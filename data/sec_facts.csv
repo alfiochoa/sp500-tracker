@@ -1,502 +1,499 @@
-symbol,cik,shares,shares_date,shares_basis,public_float_usd,name,sector
-A,1090872,281928854,2026-08-26,cover_page,26600000000.0,Agilent Technologies,Health Care
-AAPL,320193,14594180000,2026-07-17,cover_page,3253431000000.0,Apple Inc.,Information Technology
-ABBV,1551152,1767117285,2026-07-27,cover_page,325061294916.0,AbbVie,Health Care
-ABNB,1559720,602000000,2026-06-30,diluted_weighted_avg,56200000000.0,Airbnb,Consumer Discretionary
-ACGL,947484,341229126,2026-07-30,cover_page,33000000000.0,Arch Capital Group,Financials
-ACN,1467373,637016143,2010-03-19,cover_page,218315987018.0,Accenture,Information Technology
-ADBE,796343,389200000,2026-09-18,cover_page,144940000000.0,Adobe Inc.,Information Technology
-ADI,6281,484565465,2026-08-01,cover_page,81121000000.0,Analog Devices,Information Technology
-ADM,7084,481959583,2026-07-30,cover_page,25200000000.0,Archer Daniels Midland,Consumer Staples
-ADP,8670,397262737,2026-07-31,cover_page,103569897016.0,Automatic Data Processing,Industrials
-ADSK,769397,209000000,2026-08-21,cover_page,64500000000.0,Autodesk,Information Technology
-AEE,1002910,276843251,2026-07-30,cover_page,25948493142.0,Ameren,Utilities
-AEP,4904,544104955,2026-05-05,cover_page,56119786438.0,American Electric Power,Utilities
-AES,874761,713438630,2026-07-31,cover_page,7490000000.0,AES Corporation,Utilities
-AFL,4977,501343298,2026-07-28,cover_page,56035389963.0,Aflac,Financials
-AIG,5272,522893169,2026-07-31,cover_page,47910000000.0,American International Group,Financials
-AIZ,1267238,49323767,2026-07-31,cover_page,9930000000.0,Assurant,Financials
-AJG,354190,256300000,2026-06-30,cover_page,71117000000.0,Arthur J. Gallagher & Co.,Financials
-AKAM,1086222,143716609,2026-08-03,cover_page,11183900000.0,Akamai Technologies,Information Technology
-ALB,915913,118005057,2026-07-29,cover_page,7400000000.0,Albemarle Corporation,Materials
-ALGN,1097149,71039852,2026-07-31,cover_page,11100000000.0,Align Technology,Health Care
-ALL,899051,252857950,2026-07-16,cover_page,52830000000.0,Allstate,Financials
-ALLE,1579241,85036786,2026-07-20,cover_page,12300000000.0,Allegion,Industrials
-AMAT,6951,793597443,2026-07-26,cover_page,121318219350.0,Applied Materials,Information Technology
-AMCR,1748790,462345690,2026-08-12,cover_page,19300000000.0,Amcor,Materials
-AMD,2488,1632475042,2026-07-29,cover_page,232300000000.0,Advanced Micro Devices,Information Technology
-AME,1037868,229261244,2026-07-28,cover_page,41800000000.0,Ametek,Industrials
-AMGN,318154,540632005,2026-07-30,cover_page,150100000000.0,Amgen,Health Care
-AMP,820027,88333219,2026-07-24,cover_page,50300000000.0,Ameriprise Financial,Financials
-AMT,1053507,465960048,2026-07-21,cover_page,103400000000.0,American Tower,Real Estate
-AMZN,1018724,10786313572,2026-07-22,cover_page,2118061430046.0,Amazon,Consumer Discretionary
-ANET,1596532,1261224648,2026-07-30,cover_page,105600000000.0,Arista Networks,Information Technology
-AON,315293,212125434,2026-07-28,cover_page,76965213677.0,Aon plc,Financials
-AOS,91142,75732188,2015-08-05,cover_page,,A. O. Smith,Industrials
-APA,1841666,350351510,2026-07-31,cover_page,6561964169.0,APA Corporation,Energy
-APD,2969,222685530,2026-06-30,cover_page,65600000000.0,Air Products,Materials
-APH,820313,1232983457,2026-07-28,cover_page,106029000000.0,Amphenol,Information Technology
-APO,1858681,590543159,2026-08-05,cover_page,58394760022.0,Apollo Global Management,Financials
-APP,1751008,335291000,2026-06-30,balance_sheet,102700000000.0,AppLovin,Communication Services
-APTV,1521332,207633331,2026-07-31,cover_page,14783719749.0,Aptiv,Consumer Discretionary
-ARE,1035443,174247570,2026-07-15,cover_page,12400000000.0,Alexandria Real Estate Equities,Real Estate
-ARES,1176948,103332418,2019-04-29,cover_page,326653262.0,Ares Management,Financials
-ATO,731802,168988553,2026-07-31,cover_page,24413133216.0,Atmos Energy,Utilities
-AVGO,1730168,4773629865,2026-08-28,cover_page,939200000000.0,Broadcom,Information Technology
-AVY,8818,75788142,2026-08-01,cover_page,13600000000.0,Avery Dennison,Materials
-AWK,1410636,198728989,2026-07-20,cover_page,23779400000.0,American Water Works,Utilities
-AXON,1069183,81237415,2026-07-31,cover_page,62200000000.0,Axon Enterprise,Industrials
-AXP,4962,675309833,2026-07-14,cover_page,221800000000.0,American Express,Financials
-AZO,866787,16325355,2026-06-05,cover_page,57759306497.0,AutoZone,Consumer Discretionary
-BA,12927,790370020,2026-07-21,cover_page,158300000000.0,Boeing,Industrials
-BAC,70858,6992748365,2026-07-30,cover_page,351903673230.0,Bank of America,Financials
-BALL,9389,264703357,2026-07-31,cover_page,15260000000.0,Ball Corporation,Materials
-BAX,10456,516995999,2026-07-23,cover_page,16000000000.0,Baxter International,Health Care
-BBY,764478,209727698,2026-09-02,cover_page,11900000000.0,Best Buy,Consumer Discretionary
-BDX,10795,272386800,2026-06-30,cover_page,65472902857.0,Becton Dickinson,Health Care
-BEN,38777,508076910,2026-07-22,cover_page,5900000000.0,Franklin Resources,Financials
-BF.B,14693,472669000,2025-04-30,balance_sheet,9000000000.0,Brown–Forman,Consumer Staples
-BIIB,875045,146800000,2025-12-31,balance_sheet,18378285308.0,Biogen,Health Care
-BKNG,1075531,751380500,2026-07-27,cover_page,187400000000.0,Booking Holdings,Consumer Discretionary
-BKR,1701605,992674071,2026-07-23,cover_page,37733037083.0,Baker Hughes,Energy
-BLK,2012383,154926181,2025-04-30,cover_page,159000000000.0,BlackRock,Financials
-BMY,14272,2042714656,2026-07-22,cover_page,94188864457.0,Bristol Myers Squibb,Health Care
-BNY,1390777,678504142,2026-06-30,cover_page,64230991381.0,BNY Mellon,Financials
-BR,1383312,114021798,2026-07-31,cover_page,25945139278.0,Broadridge Financial Solutions,Industrials
-BRK.B,1067983,941481,2011-04-29,cover_page,902700000000.0,Berkshire Hathaway,Financials
-BRO,79282,334610357,2026-07-24,cover_page,31616025136.0,Brown & Brown,Financials
-BSX,885725,1449229526,2026-07-30,cover_page,158700000000.0,Boston Scientific,Health Care
-BX,1393818,750625114,2026-07-31,cover_page,108900000000.0,Blackstone Inc.,Financials
-BXP,1037540,159661556,2026-07-31,cover_page,10663223539.0,"BXP, Inc.",Real Estate
-C,831001,1749319009,2026-01-31,cover_page,156200000000.0,Citigroup,Financials
-CAH,721371,232575728,2026-07-31,cover_page,48192692777.0,Cardinal Health,Health Care
-CARR,1783180,830580423,2026-04-15,cover_page,58500000000.0,Carrier Global,Industrials
-CASY,726958,36960167,2026-09-02,cover_page,19100000000.0,Casey's,Consumer Staples
-CAT,18230,459674889,2026-06-30,cover_page,180900000000.0,Caterpillar Inc.,Industrials
-CBOE,1374310,104431019,2026-07-24,cover_page,24400000000.0,Cboe Global Markets,Financials
-CBRE,1138118,289575298,2026-07-27,cover_page,41500000000.0,CBRE Group,Real Estate
-CCI,1051470,425455439,2026-08-03,cover_page,44700000000.0,Crown Castle,Real Estate
-CCL,815097,1344610129,2026-09-22,cover_page,25100000000.0,Carnival Corporation,Consumer Discretionary
-CDNS,813672,271799000,2025-12-31,balance_sheet,83968000000.0,Cadence Design Systems,Information Technology
-CDW,1402057,125017426,2026-07-31,cover_page,23377000000.0,CDW Corporation,Information Technology
-CEG,1868275,354307379,2026-07-31,cover_page,100560269473.0,Constellation Energy,Utilities
-CF,1324404,151338130,2026-08-03,cover_page,14796888341.0,CF Industries,Materials
-CFG,759944,421176788,2026-07-24,cover_page,19237809260.0,Citizens Financial Group,Financials
-CHD,313927,237203907,2026-07-29,cover_page,22900000000.0,Church & Dwight,Consumer Staples
-CHRW,1043277,116851258,2026-07-29,cover_page,11317245827.0,C.H. Robinson,Industrials
-CHTR,1091667,270927828,2016-06-30,cover_page,37100000000.0,Charter Communications,Communication Services
-CI,1739940,264240486,2026-07-24,cover_page,88000000000.0,Cigna,Health Care
-CIEN,936395,141808525,2026-08-28,cover_page,10300000000.0,Ciena,Information Technology
-CINF,20286,153478045,2026-07-22,cover_page,22846561651.0,Cincinnati Financial,Financials
-CL,21665,797172829,2026-06-30,cover_page,73400000000.0,Colgate-Palmolive,Consumer Staples
-CLX,21076,120921351,2026-04-16,cover_page,19900000000.0,Clorox,Consumer Staples
-CMCSA,1166691,2063073161,2009-12-31,cover_page,130745000000.0,Comcast,Communication Services
-CME,1156375,66643583,2010-02-17,cover_page,98900000000.0,CME Group,Financials
-CMG,1058090,1265418000,2026-07-24,cover_page,64000000000.0,Chipotle Mexican Grill,Consumer Discretionary
-CMI,26172,137664487,2026-06-30,cover_page,45100000000.0,Cummins,Industrials
-CMS,811156,313577136,2026-07-13,cover_page,20644000000.0,CMS Energy,Utilities
-CNC,1071739,493995000,2026-07-24,cover_page,26700000000.0,Centene Corporation,Health Care
-CNP,1130310,654169480,2026-04-15,cover_page,23867105630.0,CenterPoint Energy,Utilities
-COF,927628,613484836,2026-06-30,cover_page,135200000000.0,Capital One,Financials
-COHR,820318,195832246,2026-08-10,cover_page,34498305389.0,Coherent Corp.,Information Technology
-COIN,1679788,263782000,2026-06-30,balance_sheet,74200000000.0,Coinbase,Financials
-COO,711404,190155294,2026-09-03,cover_page,16200000000.0,Cooper Companies (The),Health Care
-COP,1163165,1201337479,2026-06-30,cover_page,112000000000.0,ConocoPhillips,Energy
-COR,1140859,190827165,2026-07-31,cover_page,37887695618.0,Cencora,Health Care
-COST,909832,443129349,2026-09-29,cover_page,451600000000.0,Costco,Consumer Staples
-CPAY,1175454,65659599,2026-07-31,cover_page,22608739528.0,Corpay,Financials
-CPRT,900075,926330452,2026-09-25,cover_page,35722169296.0,Copart,Industrials
-CPT,906345,100539350,2026-07-24,cover_page,11980283165.0,Camden Property Trust,Real Estate
-CRH,849395,665284511,2026-07-20,cover_page,61825009498.0,CRH plc,Materials
-CRL,1100682,47738872,2026-07-25,cover_page,7322905711.0,Charles River Laboratories,Health Care
-CRM,1108524,823000000,2026-08-20,cover_page,191800000000.0,Salesforce,Information Technology
-CRWD,1535527,1023934842,2026-08-20,cover_page,109300000000.0,CrowdStrike,Information Technology
-CSCO,858877,3942586873,2026-08-27,cover_page,294500000000.0,Cisco,Information Technology
-CSGP,1057352,405197588,2026-07-27,cover_page,33900000000.0,CoStar Group,Real Estate
-CSX,277948,1852474917,2026-06-30,cover_page,61000000000.0,CSX Corporation,Industrials
-CTAS,723254,397075093,2026-09-30,cover_page,74381019287.0,Cintas,Industrials
-CVNA,1690820,740174000,2026-06-30,diluted_weighted_avg,43800000000.0,Carvana,Consumer Discretionary
-CVS,64803,1278970369,2026-07-29,cover_page,86382523283.0,CVS Health,Health Care
-CVX,93410,1975771274,2026-06-30,cover_page,247400000000.0,Chevron Corporation,Energy
-D,715957,879455403,2026-04-24,cover_page,48200000000.0,Dominion Energy,Utilities
-DAL,27904,657912380,2026-09-30,cover_page,32100000000.0,Delta Air Lines,Industrials
-DASH,1792789,440833000,2026-06-30,diluted_weighted_avg,90800000000.0,DoorDash,Consumer Discretionary
-DD,1666700,135042975,2026-07-31,cover_page,12000000000.0,DuPont,Industrials
-DDOG,1561550,78180606,2018-12-31,balance_sheet,43000000000.0,Datadog,Information Technology
-DE,315189,269625412,2026-08-02,cover_page,124313866554.0,Deere & Company,Industrials
-DECK,910521,136414227,2026-07-09,cover_page,14764483936.0,Deckers Brands,Consumer Discretionary
-DELL,1571996,640000000,2026-07-31,balance_sheet,39200000000.0,Dell Technologies,Information Technology
-DG,29534,220616790,2026-08-25,cover_page,21100000000.0,Dollar General,Consumer Staples
-DGX,1022079,110373360,2026-07-15,cover_page,20000000000.0,Quest Diagnostics,Health Care
-DHI,882184,279701267,2026-07-16,cover_page,39000000000.0,D. R. Horton,Consumer Discretionary
-DHR,313616,702986054,2026-07-16,cover_page,125900000000.0,Danaher Corporation,Health Care
-DIS,1744489,1726686902,2026-07-29,cover_page,176600000000.0,Walt Disney Company (The),Communication Services
-DLR,1297996,351406070,2026-04-29,cover_page,59000000000.0,Digital Realty,Real Estate
-DLTR,935703,187630299,2026-08-25,cover_page,21898064491.0,Dollar Tree,Consumer Staples
-DOC,765880,689527260,2026-08-03,cover_page,9400000000.0,Healthpeak Properties,Real Estate
-DOV,29905,134680225,2026-07-17,cover_page,25034983332.0,Dover Corporation,Industrials
-DOW,1751788,720741438,2026-03-31,cover_page,18700000000.0,Dow Inc.,Materials
-DPZ,1286681,32896056,2026-10-06,cover_page,15285523540.0,Domino's,Consumer Discretionary
-DRI,940944,113143224,2026-09-21,cover_page,20084300000.0,Darden Restaurants,Consumer Discretionary
-DTE,936340,208028313,2026-03-31,cover_page,27300000000.0,DTE Energy,Utilities
-DUK,1326160,779596217,2026-04-30,cover_page,91703190830.0,Duke Energy,Utilities
-DVA,927066,63800000,2026-07-31,cover_page,10600000000.0,DaVita,Health Care
-DVN,1090012,1100000000,2026-07-22,cover_page,20200000000.0,Devon Energy,Energy
-DXCM,1093557,377360765,2026-07-23,cover_page,34200000000.0,Dexcom,Health Care
-EBAY,1065088,445000000,2026-07-31,cover_page,34086444146.0,eBay Inc.,Consumer Discretionary
-ECHO,1415404,47687039,2020-09-30,balance_sheet,3741000000.0,EchoStar,Communication Services
-ECL,31462,280328603,2026-06-30,cover_page,67088288734.0,Ecolab,Materials
-ED,1047862,368529705,2026-04-30,cover_page,36200000000.0,Consolidated Edison,Utilities
-EFX,33185,117484896,2026-07-10,cover_page,32108903494.0,Equifax,Industrials
-EG,1095073,38342734,2026-07-27,cover_page,14300000000.0,Everest Group,Financials
-EIX,827052,384793941,2026-04-21,cover_page,19800000000.0,Edison International,Utilities
-EL,1001250,364800000,2026-06-30,diluted_weighted_avg,26000000000.0,Estée Lauder Companies (The),Consumer Staples
-ELV,1156039,216869290,2026-07-10,cover_page,87349478366.0,Elevance Health,Health Care
-EME,105634,44109901,2026-07-24,cover_page,17258000000.0,Emcor,Industrials
-EMR,32604,557800000,2026-06-30,cover_page,61500000000.0,Emerson Electric,Industrials
-EOG,821189,524529176,2026-07-28,cover_page,65231000000.0,EOG Resources,Energy
-EQIX,1101239,98671686,2026-07-28,cover_page,77800000000.0,Equinix,Real Estate
-EQT,33213,625516000,2026-07-14,cover_page,34700000000.0,EQT Corporation,Energy
-ERIE,922621,2542,2021-06-30,diluted_weighted_avg,8700000000.0,Erie Indemnity,Financials
-ES,72741,376674754,2026-07-31,cover_page,23590442517.0,Eversource Energy,Utilities
-ESS,920522,64268439,2026-07-23,cover_page,18100000000.0,Essex Property Trust,Real Estate
-ETN,1551182,388400000,2026-06-30,cover_page,139000000000.0,Eaton Corporation,Industrials
-ETR,65984,457832070,2026-03-31,cover_page,37100000000.0,Entergy,Utilities
-EVRG,1711269,230513025,2026-04-30,cover_page,15667375144.0,Evergy,Utilities
-EW,1099800,576400000,2026-07-31,cover_page,45899189298.0,Edwards Lifesciences,Health Care
-EXC,1109357,1023208142,2026-03-31,cover_page,43835664870.0,Exelon,Utilities
-EXE,895126,231503789,2026-07-24,cover_page,19600000000.0,Expand Energy,Energy
-EXPD,746515,129990622,2026-07-31,cover_page,15362848688.0,Expeditors International,Industrials
-EXPE,1324424,114473000,2026-06-30,balance_sheet,19967985000.0,Expedia Group,Consumer Discretionary
-EXR,1289490,211269558,2026-07-24,cover_page,30991880775.0,Extra Space Storage,Real Estate
-F,37996,3727332952,2011-04-28,cover_page,42411872532.0,Ford Motor Company,Consumer Discretionary
-FANG,1539838,280024353,2026-07-31,cover_page,25800000000.0,Diamondback Energy,Energy
-FAST,815556,1147497573,2026-07-10,cover_page,48111881160.0,Fastenal,Industrials
-FCX,831259,1436017523,2026-07-31,cover_page,61900000000.0,Freeport-McMoRan,Materials
-FDS,1013237,35565543,2026-06-25,cover_page,17509083420.0,FactSet,Financials
-FDX,1048911,236581188,2026-07-16,cover_page,64600000000.0,FedEx,Industrials
-FDXF,2082247,149518133,2026-08-03,cover_page,,FedEx Freight,Industrials
-FE,1031296,578431175,2026-03-31,cover_page,23208851454.0,FirstEnergy,Utilities
-FERG,2011641,193452717,2026-08-03,cover_page,42870902857.0,Ferguson Enterprises,Industrials
-FFIV,1048695,56627182,2026-08-03,cover_page,15351963269.0,"F5, Inc.",Information Technology
-FICO,814547,21597635,2026-07-17,cover_page,36060682209.0,Fair Isaac,Information Technology
-FIS,1136893,515705917,2026-07-31,cover_page,42560250917.0,Fidelity National Information Services,Financials
-FISV,798354,531766721,2026-07-31,cover_page,93881636110.0,Fiserv,Financials
-FITB,35527,906892564,2026-07-31,cover_page,23900000000.0,Fifth Third Bancorp,Financials
-FIX,1035983,35194329,2026-07-17,cover_page,18640000000.0,Comfort Systems USA,Industrials
-FLEX,866374,369402978,2026-07-24,cover_page,21100000000.0,Flex Ltd.,Information Technology
-FOX,1754301,1,2019-03-18,cover_page,,Fox Corporation (Class B),Communication Services
-FOXA,1754301,1,2019-03-18,cover_page,,Fox Corporation (Class A),Communication Services
-FRT,34903,86389197,2026-04-28,cover_page,8200000000.0,Federal Realty Investment Trust,Real Estate
-FSLR,1274494,107469788,2026-07-24,cover_page,17700000000.0,First Solar,Information Technology
-FTNT,1262039,733713653,2026-07-28,cover_page,56846175983.0,Fortinet,Information Technology
-GD,40533,270389759,2025-12-31,balance_sheet,69581612877.0,General Dynamics,Industrials
-GDDY,1609711,126647704,2026-07-24,cover_page,24900000000.0,GoDaddy,Information Technology
-GE,40545,1037562513,2026-06-30,cover_page,270200000000.0,GE Aerospace,Industrials
-GEHC,1932393,456654068,2024-06-30,balance_sheet,34000000000.0,GE HealthCare,Health Care
-GEN,849399,598587032,2026-08-04,cover_page,15555822937.0,Gen Digital,Information Technology
-GEV,1996810,266333581,2026-06-30,cover_page,144000000000.0,GE Vernova,Industrials
-GILD,882095,1239955155,2026-07-31,cover_page,103200000000.0,Gilead Sciences,Health Care
-GIS,40704,534687144,2026-09-16,cover_page,25787000000.0,General Mills,Consumer Staples
-GL,320335,76849447,2026-07-31,cover_page,10000000000.0,Globe Life,Financials
-GLW,24741,861388331,2026-07-24,cover_page,45000000000.0,Corning Inc.,Information Technology
-GM,1467858,877451541,2026-07-10,cover_page,47000000000.0,General Motors,Consumer Discretionary
-GNRC,1474735,59006361,2026-07-31,cover_page,8000000000.0,Generac,Industrials
-GOOG,1652044,12230000000,2026-06-30,balance_sheet,1900000000000.0,Alphabet Inc. (Class C),Communication Services
-GOOGL,1652044,12230000000,2026-06-30,balance_sheet,1900000000000.0,Alphabet Inc. (Class A),Communication Services
-GPC,40987,137859758,2026-07-17,cover_page,16900000000.0,Genuine Parts Company,Consumer Discretionary
-GPN,1123360,264618390,2026-07-31,cover_page,19310238934.0,Global Payments,Financials
-GS,886982,291171408,2026-07-17,cover_page,213200000000.0,Goldman Sachs,Financials
-GWW,277135,47100942,2026-07-28,cover_page,41053116330.0,W. W. Grainger,Industrials
-HAL,45012,833130367,2026-07-17,cover_page,15200000000.0,Halliburton,Energy
-HAS,46080,141044467,2026-07-20,cover_page,10300000000.0,Hasbro,Consumer Discretionary
-HD,354950,997689626,2026-08-18,cover_page,371800000000.0,Home Depot (The),Consumer Discretionary
-HIG,874766,270872002,2026-07-22,cover_page,36000000000.0,Hartford (The),Financials
-HII,1501585,39404598,2026-07-24,cover_page,9475000000.0,Huntington Ingalls Industries,Industrials
-HLT,1585689,225064910,2026-07-23,cover_page,61525000000.0,Hilton Worldwide,Consumer Discretionary
-HON,773840,316940010,2026-06-30,cover_page,145300000000.0,Honeywell Technologies,Industrials
-HONA,2089271,316952725,2026-07-25,cover_page,,Honeywell Aerospace,Industrials
-HOOD,1783879,232609957,2021-06-30,balance_sheet,71300000000.0,Robinhood Markets,Financials
-HPE,1645590,1327464779,2026-08-27,cover_page,21184000000.0,Hewlett Packard Enterprise,Information Technology
-HPQ,47217,901790969,2026-08-19,cover_page,24121817659.0,HP Inc.,Information Technology
-HRL,48465,550898000,2026-07-26,diluted_weighted_avg,8637339615.0,Hormel Foods,Consumer Staples
-HSIC,1000228,111446542,2026-07-27,cover_page,8885457000.0,Henry Schein,Health Care
-HST,1070750,685124399,2026-08-05,cover_page,10405713884.0,Host Hotels & Resorts,Real Estate
-HSY,47111,223805223,2014-02-07,cover_page,24680833539.0,Hershey Company (The),Consumer Staples
-HUBB,48898,53253805,2025-12-31,balance_sheet,21586750695.0,Hubbell Incorporated,Industrials
-HWM,4281,398801399,2026-08-03,cover_page,75000000000.0,Howmet Aerospace,Industrials
-IBKR,1381197,42231651,2011-05-06,cover_page,23755862670.0,Interactive Brokers,Financials
-IBM,51143,942134390,2026-06-30,cover_page,274500000000.0,IBM,Information Technology
-ICE,1571949,561394487,2026-07-27,cover_page,104400000000.0,Intercontinental Exchange,Financials
-IDXX,874716,78781116,2026-07-31,cover_page,42899749759.0,Idexx Laboratories,Health Care
-IEX,832101,73719896,2026-07-24,cover_page,13228549364.0,IDEX Corporation,Industrials
-IFF,51253,255149963,2026-07-31,cover_page,18848336277.0,International Flavors & Fragrances,Materials
-ILMN,1110803,151000000,2026-07-24,cover_page,9200000000.0,"Illumina, Inc.",Health Care
-INTC,50863,5044000000,2026-07-17,cover_page,99300000000.0,Intel,Information Technology
-INTU,896878,267236000,2026-08-31,cover_page,135600000000.0,Intuit,Information Technology
-INVH,1687229,590623226,2026-07-29,cover_page,20100000000.0,Invitation Homes,Real Estate
-IP,51434,529569895,2026-07-31,cover_page,24671507117.0,International Paper,Materials
-IR,1699150,387999429,2026-07-24,cover_page,33000000000.0,Ingersoll Rand,Industrials
-IRM,1020569,297702812,2026-07-24,cover_page,29800000000.0,Iron Mountain,Real Estate
-ISRG,1035267,353278038,2026-07-16,cover_page,193900000000.0,Intuitive Surgical,Health Care
-IT,749251,63148976,2026-07-31,cover_page,30300000000.0,Gartner,Information Technology
-ITW,49826,284800000,2026-06-30,cover_page,71900000000.0,Illinois Tool Works,Industrials
-IVZ,914208,441499780,2026-06-30,cover_page,5700000000.0,Invesco,Financials
-J,52988,117038611,2026-07-24,cover_page,14400000000.0,Jacobs Solutions,Industrials
-JBHT,728535,93914939,2026-06-30,cover_page,10900000000.0,J.B. Hunt,Industrials
-JBL,898293,104787089,2026-06-24,cover_page,14400000000.0,Jabil,Information Technology
-JCI,833444,935500000,2016-09-02,balance_sheet,52600000000.0,Johnson Controls,Industrials
-JKHY,779152,70112608,2026-08-12,cover_page,13092756060.0,Jack Henry & Associates,Financials
-JNJ,200406,2409898597,2026-07-17,cover_page,367000000000.0,Johnson & Johnson,Health Care
-JPM,19617,2658186195,2026-06-30,cover_page,794433813496.0,JPMorgan Chase,Financials
-KDP,1418135,1360826038,2026-08-10,cover_page,44800000000.0,Keurig Dr Pepper,Consumer Staples
-KEY,91576,1067128554,2026-07-31,cover_page,19378924449.0,KeyCorp,Financials
-KEYS,1601046,170244745,2026-08-27,cover_page,17000000000.0,Keysight Technologies,Information Technology
-KHC,1637459,1185823758,2026-08-01,cover_page,22000000000.0,Kraft Heinz,Consumer Staples
-KIM,879101,670789373,2026-07-28,cover_page,14200000000.0,Kimco Realty,Real Estate
-KKR,1404912,897635601,2026-08-05,cover_page,91100000000.0,KKR & Co.,Financials
-KLAC,319201,1306546783,2026-08-03,cover_page,159300000000.0,KLA Corporation,Information Technology
-KMB,55785,332579038,2026-07-28,cover_page,42800000000.0,Kimberly-Clark,Consumer Staples
-KMI,1506307,2226802089,2026-07-23,cover_page,57054291328.0,Kinder Morgan,Energy
-KR,56873,590588700,2026-09-15,cover_page,46100000000.0,Kroger,Consumer Staples
-KVUE,1944048,1920773467,2026-07-31,cover_page,39600000000.0,Kenvue,Consumer Staples
-L,60086,204427720,2026-07-31,cover_page,15362000000.0,Loews Corporation,Financials
-LDOS,1336920,125492209,2026-07-28,cover_page,21002965945.0,Leidos,Industrials
-LEN,920760,240990000,2026-08-31,diluted_weighted_avg,24643058075.0,Lennar,Consumer Discretionary
-LH,920148,81100000,2026-08-04,cover_page,21700000000.0,Labcorp,Health Care
-LHX,202058,186214616,2026-07-24,cover_page,46020545333.0,L3Harris,Industrials
-LIN,1707925,460980163,2026-06-30,cover_page,220000000000.0,Linde plc,Materials
-LITE,1633978,89700000,2026-08-14,cover_page,16469000000.0,Lumentum,Information Technology
-LLY,59478,941357065,2026-08-03,cover_page,807887000000.0,Lilly (Eli),Health Care
-LMT,936468,230790753,2026-07-20,cover_page,106500000000.0,Lockheed Martin,Industrials
-LNT,352541,258277037,2026-03-31,cover_page,15500000000.0,Alliant Energy,Utilities
-LOW,60667,561054019,2026-08-25,cover_page,126900000000.0,Lowe's,Consumer Discretionary
-LRCX,707549,1251321000,2026-08-04,cover_page,178309002956.0,Lam Research,Information Technology
-LULU,1397187,105594064,2026-08-28,cover_page,17576000000.0,Lululemon Athletica,Consumer Discretionary
-LUV,92380,489208201,2026-07-22,cover_page,16890396912.0,Southwest Airlines,Industrials
-LVS,1300514,647701184,2026-07-22,cover_page,13023793216.0,Las Vegas Sands,Consumer Discretionary
-LYB,1489393,323037952,2026-07-29,cover_page,14800000000.0,LyondellBasell,Materials
-LYV,1335258,235633860,2026-07-23,cover_page,24100000000.0,Live Nation Entertainment,Communication Services
-MA,1141391,122530193,2010-10-27,cover_page,505000000000.0,Mastercard,Financials
-MAA,912595,116384802,2026-04-27,cover_page,11900000000.0,Mid-America Apartment Communities,Real Estate
-MAR,1048286,260766288,2026-07-27,cover_page,61232412426.0,Marriott International,Consumer Discretionary
-MCD,63908,707641531,2026-06-30,cover_page,208464334129.0,McDonald's,Consumer Discretionary
-MCHP,827054,543008691,2026-07-28,cover_page,34000000000.0,Microchip Technology,Information Technology
-MCK,927653,116590363,2026-07-31,cover_page,95300000000.0,McKesson,Health Care
-MCO,1059556,173200000,2026-06-30,cover_page,87000000000.0,Moody's Corporation,Financials
-MDLZ,1103982,1743809975,2010-06-30,balance_sheet,87100000000.0,Mondelez International,Consumer Staples
-MDT,1613103,1279137890,2026-08-28,cover_page,120100000000.0,Medtronic,Health Care
-MET,1099219,635476927,2026-07-31,cover_page,53600000000.0,MetLife,Financials
-META,1326801,2565000000,2026-06-30,diluted_weighted_avg,1600000000000.0,Meta Platforms,Communication Services
-MGM,789570,251592756,2026-07-27,cover_page,5800000000.0,MGM Resorts,Consumer Discretionary
-MKC,63754,269300000,2026-08-31,diluted_weighted_avg,19353507870.0,McCormick & Company,Consumer Staples
-MLM,916076,60065839,2026-07-27,cover_page,28822918628.0,Martin Marietta Materials,Materials
-MMM,66740,515722417,2026-06-30,cover_page,81100000000.0,3M,Industrials
-MNST,865752,979525882,2026-07-31,cover_page,56505471480.0,Monster Beverage,Consumer Staples
-MO,764180,1669743926,2026-07-22,cover_page,98000000000.0,Altria,Consumer Staples
-MOS,1285785,317895646,2026-07-31,cover_page,11500000000.0,Mosaic Company (The),Materials
-MPC,1510295,280824763,2026-07-30,cover_page,50600000000.0,Marathon Petroleum,Energy
-MPWR,1280452,49143000,2026-07-29,cover_page,24700000000.0,Monolithic Power Systems,Information Technology
-MRK,310158,2467171638,2026-07-31,cover_page,198051000000.0,Merck & Co.,Health Care
-MRNA,1682852,399235889,2026-07-24,cover_page,9900000000.0,Moderna,Health Care
-MRSH,62709,477211268,2026-07-16,cover_page,107422546097.0,Marsh McLennan,Financials
-MRVL,1835632,876900000,2026-08-21,cover_page,64119895583.0,Marvell Technology,Information Technology
-MS,895421,1570566292,2026-07-31,cover_page,217968854713.0,Morgan Stanley,Financials
-MSCI,1408198,72700000,2026-07-14,cover_page,43149826814.0,MSCI,Financials
-MSFT,789019,7425545491,2026-07-23,cover_page,3600000000000.0,Microsoft,Information Technology
-MSI,68505,165493788,2026-07-31,cover_page,61000000000.0,Motorola Solutions,Information Technology
-MTB,36270,144416262,2026-07-31,cover_page,29618092321.0,M&T Bank,Financials
-MTD,1037646,20036559,2026-06-30,cover_page,24200000000.0,Mettler Toledo,Health Care
-MU,723125,1131423212,2026-10-02,cover_page,368100000000.0,Micron Technology,Information Technology
-NCLH,1513761,459187846,2026-07-23,cover_page,9000000000.0,Norwegian Cruise Line Holdings,Consumer Discretionary
-NDAQ,1120193,558977372,2026-07-16,cover_page,40600000000.0,"Nasdaq, Inc.",Financials
-NDSN,72331,55699366,2026-08-18,cover_page,10705289437.0,Nordson Corporation,Industrials
-NEE,753308,2085341456,2026-03-31,cover_page,142860484569.0,NextEra Energy,Utilities
-NEM,1164727,1053692271,2026-07-16,cover_page,64108664771.0,Newmont,Materials
-NFLX,1065280,4163939676,2026-06-30,cover_page,565657747980.0,Netflix,Communication Services
-NI,1111711,479560100,2026-07-29,cover_page,18966136571.0,NiSource,Utilities
-NKE,320187,855351589,2015-07-17,cover_page,80529120635.0,"Nike, Inc.",Consumer Discretionary
-NOC,1133421,142063026,2026-07-16,cover_page,71500000000.0,Northrop Grumman,Industrials
-NOW,1373715,1034000000,2026-06-30,cover_page,175700000000.0,ServiceNow,Information Technology
-NRG,1013871,210210483,2026-07-31,cover_page,26643647974.0,NRG Energy,Utilities
-NSC,702165,224608373,2026-06-30,cover_page,57481458868.0,Norfolk Southern,Industrials
-NTAP,1002047,196419005,2026-08-28,cover_page,17100000000.0,NetApp,Information Technology
-NTRS,73124,182955653,2026-06-30,cover_page,24100000000.0,Northern Trust,Financials
-NUE,73309,226875676,2026-07-04,cover_page,31440000000.0,Nucor,Materials
-NVDA,1045810,24100000000,2026-08-21,cover_page,4000000000000.0,Nvidia,Information Technology
-NVR,906163,2664860,2026-07-31,cover_page,20284815000.0,"NVR, Inc.",Consumer Discretionary
-NWS,1564708,579000000,2013-06-30,balance_sheet,,News Corp (Class B),Communication Services
-NWSA,1564708,579000000,2013-06-30,balance_sheet,,News Corp (Class A),Communication Services
-O,726728,946218033,2026-07-30,cover_page,52600000000.0,Realty Income,Real Estate
-ODFL,878927,207356622,2026-07-31,cover_page,30418290020.0,Old Dominion,Industrials
-OKE,1039684,630369667,2026-07-27,cover_page,51100000000.0,Oneok,Energy
-OMC,29989,313100000,2025-12-31,balance_sheet,13815889740.0,Omnicom Group,Communication Services
-ON,1097864,389311721,2026-07-29,cover_page,23198209519.0,ON Semiconductor,Information Technology
-ORCL,1341439,3023736000,2026-09-07,cover_page,346760150000.0,Oracle Corporation,Information Technology
-ORLY,898173,808960792,2026-08-03,cover_page,63300585790.0,O'Reilly Automotive,Consumer Discretionary
-OTIS,1781335,380669339,2026-07-15,cover_page,38824474742.0,Otis Worldwide,Industrials
-OXY,797468,999637371,2026-07-31,cover_page,41400000000.0,Occidental Petroleum,Energy
-P,1474432,333227251,2026-08-31,cover_page,17000000000.0,Everpure,Information Technology
-PANW,1327567,818000000,2026-08-31,cover_page,123400000000.0,Palo Alto Networks,Information Technology
-PAYX,723531,355980473,2026-08-31,cover_page,35959981648.0,Paychex,Industrials
-PCAR,75362,526364953,2026-07-24,cover_page,49010000000.0,Paccar,Industrials
-PCG,1004980,2680110496,2026-07-15,cover_page,37246000000.0,PG&E Corporation,Utilities
-PEG,788784,498420030,2026-07-20,cover_page,41911658020.0,Public Service Enterprise Group,Utilities
-PEP,77476,1362741092,2026-10-01,cover_page,179000000000.0,PepsiCo,Consumer Staples
-PFE,78003,5699673589,2026-07-29,cover_page,138000000000.0,Pfizer,Health Care
-PG,80424,2324433060,2026-07-31,cover_page,333000000000.0,Procter & Gamble,Consumer Staples
-PGR,80661,581371770,2026-07-02,cover_page,155911082530.0,Progressive Corporation,Financials
-PH,76334,126047469,2026-07-31,cover_page,110763388251.0,Parker Hannifin,Industrials
-PHM,822416,187452540,2026-07-15,cover_page,20700000000.0,PulteGroup,Consumer Discretionary
-PKG,75677,89098299,2026-07-31,cover_page,16692388603.0,Packaging Corporation of America,Materials
-PLD,1045609,932338000,2026-04-28,cover_page,97322102425.0,Prologis,Real Estate
-PLTR,1321655,2402897000,2026-06-30,balance_sheet,299300000000.0,Palantir Technologies,Information Technology
-PM,1413329,1558613439,2026-07-17,cover_page,283000000000.0,Philip Morris International,Consumer Staples
-PNC,713676,398943667,2026-07-20,cover_page,73200000000.0,PNC Financial Services,Financials
-PNR,77360,99204048,2012-06-30,balance_sheet,16631780229.0,Pentair,Industrials
-PNW,764622,121197234,2026-07-28,cover_page,10673413436.0,Pinnacle West Capital,Utilities
-PODD,1145197,69354199,2026-07-29,cover_page,22100000000.0,Insulet Corporation,Health Care
-PPG,79879,223426948,2025-12-31,balance_sheet,25642000000.0,PPG Industries,Materials
-PPL,922224,752350362,2026-04-30,cover_page,25055090846.0,PPL Corporation,Utilities
-PRU,1137774,345000000,2026-07-31,cover_page,37810000000.0,Prudential Financial,Financials
-PSA,1393311,175621134,2026-07-21,cover_page,44239441000.0,Public Storage,Real Estate
-PSX,1534701,399020916,2026-06-30,cover_page,48200000000.0,Phillips 66,Energy
-PTC,857005,108506261,2026-07-29,cover_page,18551172440.0,PTC Inc.,Information Technology
-PWR,1050915,150343393,2026-07-27,cover_page,55800000000.0,Quanta Services,Industrials
-Q,2058873,209208543,2026-07-31,cover_page,20000000000.0,Qnity Electronics,Information Technology
-QCOM,804328,1050000000,2026-07-27,cover_page,167900000000.0,Qualcomm,Information Technology
-RCL,884887,267452084,2026-07-24,cover_page,79100000000.0,Royal Caribbean Group,Consumer Discretionary
-RDDT,1713445,202326864,2026-06-30,diluted_weighted_avg,21200000000.0,Reddit,Communication Services
-REG,910606,183096790,2026-04-30,cover_page,12800000000.0,Regency Centers,Real Estate
-REGN,872589,93955110,2012-07-13,cover_page,54800000000.0,Regeneron Pharmaceuticals,Health Care
-RF,1281761,851929506,2026-08-05,cover_page,20566150882.0,Regions Financial Corporation,Financials
-RJF,720005,192361711,2026-08-03,cover_page,28106525241.0,Raymond James Financial,Financials
-RL,1037038,61300000,2026-06-27,diluted_weighted_avg,11943000000.0,Ralph Lauren Corporation,Consumer Discretionary
-RMD,943819,144252306,2026-08-10,cover_page,34917180979.0,ResMed|,Health Care
-ROK,1024478,111048676,2026-06-30,cover_page,29100000000.0,Rockwell Automation,Industrials
-ROL,84839,481145404,2026-07-13,cover_page,15803310776.0,"Rollins, Inc.",Industrials
-ROP,882835,98900874,2026-07-28,cover_page,60800000000.0,Roper Technologies,Information Technology
-ROST,745732,319453110,2026-08-14,cover_page,43685150538.0,Ross Stores,Consumer Discretionary
-RSG,1060391,306212978,2026-07-30,cover_page,77000000000.0,Republic Services,Industrials
-RTX,101829,1347758144,2026-06-30,cover_page,195405729090.0,RTX Corporation,Industrials
-RVTY,31791,111586401,2026-08-06,cover_page,11298522046.0,Revvity,Health Care
-SBAC,1034054,106088110,2026-07-28,cover_page,25100000000.0,SBA Communications,Real Estate
-SBUX,829224,1140000000,2026-07-23,cover_page,111000000000.0,Starbucks,Consumer Discretionary
-SCHW,316709,1729335714,2026-07-31,cover_page,156300000000.0,Charles Schwab Corporation,Financials
-SHW,89800,242758151,2026-06-30,cover_page,85532942889.0,Sherwin-Williams,Materials
-SJM,91419,106823183,2026-08-19,cover_page,10590293766.0,J.M. Smucker Company (The),Consumer Staples
-SKYD,2041610,1071666977,2025-11-05,cover_page,,Skydance Corporation,Communication Services
-SLB,87347,1484143231,2026-06-30,cover_page,45580000000.0,Schlumberger,Energy
-SMCI,1375365,656965384,2026-07-31,cover_page,15104749459.0,Supermicro,Information Technology
-SNA,91440,51727124,2026-07-17,cover_page,15900000000.0,Snap-on,Industrials
-SNDK,2023554,146419001,2026-08-07,cover_page,40500000000.0,Sandisk,Information Technology
-SNPS,883241,191636646,2026-08-24,cover_page,59300000000.0,Synopsys,Information Technology
-SO,92122,1127301098,2026-03-31,cover_page,101000000000.0,Southern Company,Utilities
-SOLV,1964738,170223729,2026-07-31,cover_page,13100000000.0,Solventum,Health Care
-SPG,1063761,283301181,2009-09-30,cover_page,52048000000.0,Simon Property Group,Real Estate
-SRE,1032208,653690046,2026-05-04,cover_page,49400000000.0,Sempra,Utilities
-STE,1757898,97500110,2026-08-04,cover_page,24222300000.0,Steris,Health Care
-STLD,1022671,143328088,2026-07-23,cover_page,13000000000.0,Steel Dynamics,Materials
-STT,93751,274701765,2026-07-28,cover_page,30310000000.0,State Street Corporation,Financials
-STX,1137789,226644518,2026-07-31,cover_page,65000000000.0,Seagate Technology,Information Technology
-SW,2005951,524522908,2026-07-24,cover_page,22371000000.0,Smurfit Westrock,Materials
-SWK,93556,151016641,2026-07-24,cover_page,10500000000.0,Stanley Black & Decker,Industrials
-SWKS,4127,150472782,2026-07-23,cover_page,9800000000.0,Skyworks Solutions,Information Technology
-SYF,1601712,325370840,2026-07-17,cover_page,24823465409.0,Synchrony Financial,Financials
-SYK,310764,383573046,2026-06-30,cover_page,144306436547.0,Stryker Corporation,Health Care
-SYY,96021,479096016,2026-08-04,cover_page,35217557254.0,Sysco,Consumer Staples
-T,732717,6852385650,2026-07-16,cover_page,207000000000.0,AT&T,Communication Services
-TDG,1260221,55276525,2026-07-31,cover_page,76426902522.0,TransDigm Group,Industrials
-TDY,1094285,46355673,2026-07-15,cover_page,23800000000.0,Teledyne Technologies,Information Technology
-TECH,842023,156818238,2026-08-17,cover_page,9100000000.0,Bio-Techne,Health Care
-TEL,1385157,289513228,2026-07-20,cover_page,42200000000.0,TE Connectivity,Information Technology
-TER,97210,156340750,2026-07-27,cover_page,12700000000.0,Teradyne,Information Technology
-TFC,92230,1221626188,2026-06-30,cover_page,55400000000.0,Truist Financial,Financials
-TGT,27419,454296736,2026-08-21,cover_page,45284343058.0,Target Corporation,Consumer Staples
-TJX,109198,1099974061,2026-08-21,cover_page,140000000000.0,TJX Companies,Consumer Discretionary
-TKO,1973266,193323374,2026-06-30,diluted_weighted_avg,13650540272.0,TKO Group Holdings,Communication Services
-TMO,97745,369747286,2026-06-27,cover_page,154038987000.0,Thermo Fisher Scientific,Health Care
-TMUS,1283699,1072671613,2026-07-17,cover_page,112400000000.0,T-Mobile US,Communication Services
-TPL,1811074,68974683,2026-07-31,cover_page,20000000000.0,Texas Pacific Land Corporation,Energy
-TPR,1116132,199391678,2026-07-31,cover_page,26530000000.0,"Tapestry, Inc.",Consumer Discretionary
-TRGP,1389170,214431021,2026-07-31,cover_page,37012700000.0,Targa Resources,Energy
-TRMB,864749,233179848,2026-08-07,cover_page,18700000000.0,Trimble Inc.,Information Technology
-TROW,1113169,213315850,2026-07-29,cover_page,20900000000.0,T. Rowe Price,Financials
-TRV,86312,208575022,2026-07-10,cover_page,59986121526.0,Travelers Companies (The),Financials
-TSCO,916365,521040137,2026-07-25,cover_page,22000000000.0,Tractor Supply,Consumer Discretionary
-TSLA,1318605,3949547394,2026-07-16,cover_page,892930000000.0,"Tesla, Inc.",Consumer Discretionary
-TSN,100493,354000000,2026-06-27,diluted_weighted_avg,17422448530.0,Tyson Foods,Consumer Staples
-TT,1466258,220023177,2026-07-24,cover_page,97200000000.0,Trane Technologies,Industrials
-TTWO,946581,186980443,2026-07-27,cover_page,47087317833.0,Take-Two Interactive,Communication Services
-TWLO,1447669,153575220,2026-07-24,cover_page,18700000000.0,Twilio,Information Technology
-TXN,97476,913247686,2026-07-15,cover_page,188509303179.0,Texas Instruments,Information Technology
-TXT,217346,171986917,2026-07-17,cover_page,14300000000.0,Textron,Industrials
-TYL,860731,40952274,2026-07-27,cover_page,25541975159.0,Tyler Technologies,Information Technology
-UAL,100517,324583772,2026-07-09,cover_page,25600000000.0,United Airlines Holdings,Industrials
-UBER,1543151,2042560121,2026-07-31,cover_page,187600000000.0,Uber,Industrials
-UDR,74208,324915653,2026-04-27,cover_page,5200000000.0,"UDR, Inc.",Real Estate
-UHS,352915,60789000,2026-06-30,diluted_weighted_avg,9700000000.0,Universal Health Services,Health Care
-ULTA,1403568,42757471,2026-08-24,cover_page,16866064000.0,Ulta Beauty,Consumer Discretionary
-UNH,731766,897594847,2026-07-31,cover_page,281907836350.0,UnitedHealth Group,Health Care
-UNP,100885,594075498,2026-07-17,cover_page,136100000000.0,Union Pacific Corporation,Industrials
-UPS,1090727,713924267,2010-02-17,cover_page,74239665022.0,United Parcel Service,Industrials
-URI,1067701,62646557,2026-04-20,cover_page,42700000000.0,United Rentals,Industrials
-USB,36104,1558051446,2026-07-31,cover_page,70500000000.0,U.S. Bancorp,Financials
-V,1403161,469280842,2010-01-27,cover_page,601100000000.0,Visa Inc.,Financials
-VEEV,1393052,161908850,2026-08-25,cover_page,42600000000.0,Veeva Systems,Health Care
-VICI,1705696,1101077562,2026-07-28,cover_page,34400000000.0,Vici Properties,Real Estate
-VLO,1035002,287927461,2026-07-24,cover_page,41800000000.0,Valero Energy,Energy
-VMRK,906107,374944409,2026-07-24,cover_page,25600000000.0,Vivmark Residential,Real Estate
-VRSN,1014473,90300000,2026-07-17,cover_page,16400000000.0,Verisign,Information Technology
-VRT,1674101,384988173,2026-07-27,cover_page,48225235174.0,Vertiv,Industrials
-VRTX,875320,253460924,2026-07-31,cover_page,113400000000.0,Vertex Pharmaceuticals,Health Care
-VST,1692819,335635195,2026-08-03,cover_page,65311459773.0,Vistra Corp.,Utilities
-VTR,740260,512946359,2026-07-28,cover_page,28600000000.0,Ventas,Real Estate
-VTRS,1792044,1148590864,2026-08-03,cover_page,10384706269.0,Viatris,Health Care
-VZ,732712,4154775202,2026-06-30,cover_page,182400000000.0,Verizon,Communication Services
-WAB,943452,168910851,2026-07-17,cover_page,31100000000.0,Wabtec,Industrials
-WAT,1000697,98248111,2026-08-07,cover_page,20973515517.0,Waters Corporation,Health Care
-WDAY,1327811,220000000,2018-11-30,cover_page,49500000000.0,"Workday, Inc.",Information Technology
-WDC,106040,360540944,2026-08-07,cover_page,47690000000.0,Western Digital,Information Technology
-WEC,783325,325849383,2026-06-30,cover_page,33500000000.0,WEC Energy Group,Utilities
-WFC,72971,3023999336,2026-07-17,cover_page,257300000000.0,Wells Fargo,Financials
-WM,823768,399715184,2026-07-24,cover_page,92000000000.0,Waste Management,Industrials
-WMB,107263,1223167472,2026-07-30,cover_page,67728227765.0,Williams Companies,Energy
-WMT,104169,7933746241,2026-08-26,cover_page,391703475732.0,Walmart,Consumer Staples
-WRB,11544,371227529,2026-07-27,cover_page,21940921884.0,W. R. Berkley Corporation,Financials
-WSM,719955,117779173,2026-08-23,cover_page,22608389080.0,"Williams-Sonoma, Inc.",Consumer Discretionary
-WST,105770,70375762,2026-07-20,cover_page,15700000000.0,West Pharmaceutical Services,Health Care
-WTW,1140536,92871937,2026-07-27,cover_page,29918279975.0,Willis Towers Watson,Financials
-WY,106535,720736000,2026-07-27,cover_page,18500000000.0,Weyerhaeuser,Real Estate
-WYNN,1174922,102973891,2026-07-31,cover_page,9660000000.0,Wynn Resorts,Consumer Discretionary
-XEL,72903,624634306,2026-07-28,cover_page,40260845645.0,Xcel Energy,Utilities
-XOM,2115436,4111911960,2026-06-30,cover_page,,ExxonMobil,Energy
-XYL,1524472,233486812,2026-07-24,cover_page,31000000000.0,Xylem Inc.,Industrials
-XYZ,1512673,597702000,2026-06-30,diluted_weighted_avg,39400000000.0,"Block, Inc.",Financials
-YUM,1041061,272901085,2026-07-30,cover_page,41000000000.0,Yum! Brands,Consumer Discretionary
-ZBH,1136869,190737689,2026-07-30,cover_page,18023763265.0,Zimmer Biomet,Health Care
-ZBRA,877212,47310660,2026-07-28,cover_page,15500000000.0,Zebra Technologies,Information Technology
-ZTS,1555280,413223602,2026-07-31,cover_page,69233000000.0,Zoetis,Health Care
-ABT,1800,1741812429,2026-03-31,cover_page,232169255381.0,Abbott Laboratories,Health Care
-BE,1664703,284443868,2026-04-24,cover_page,3900000000.0,Bloom Energy,Industrials
-BG,1996862,194018115,2026-04-27,cover_page,10701000000.0,Bunge Global,Consumer Staples
-CB,896159,387860106,2026-04-21,cover_page,115000000000.0,Chubb Limited,Financials
-CTSH,1058290,473869469,2026-04-24,cover_page,38100000000.0,Cognizant,Information Technology
-FTV,1659166,304861021,2026-04-24,cover_page,18200000000.0,Fortive,Industrials
-GRMN,1121788,192856206,2026-04-24,cover_page,34219000000.0,Garmin,Consumer Discretionary
-HBAN,49196,2027130587,2026-03-31,cover_page,24100000000.0,Huntington Bancshares,Financials
-HCA,860730,221839800,2026-04-27,cover_page,63269000000.0,HCA Healthcare,Health Care
-HUM,49071,120061500,2026-03-31,cover_page,29182689695.0,Humana,Health Care
-INCY,879169,199782155,2026-04-21,cover_page,11200000000.0,Incyte,Health Care
-IQV,1478242,166900000,2026-04-30,cover_page,26500000000.0,IQVIA,Health Care
-KO,21344,4302482418,2026-04-28,cover_page,300552956545.0,Coca-Cola Company (The),Consumer Staples
-LII,1069202,34799968,2026-04-22,cover_page,18200000000.0,Lennox International,Industrials
-MAS,62996,201734437,2026-03-31,cover_page,13438348177.0,Masco,Industrials
-NXPI,1413447,252471079,2026-04-24,cover_page,54700000000.0,NXP Semiconductors,Information Technology
-PFG,1126328,216012384,2026-04-22,cover_page,17700000000.0,Principal Financial Group,Financials
-PYPL,1633917,882105493,2026-04-29,cover_page,71300000000.0,PayPal,Financials
-SPGI,64040,296000000,2026-04-24,cover_page,161000000000.0,S&P Global,Financials
-VLTO,1967680,245599266,2026-04-21,cover_page,25700000000.0,Veralto,Industrials
-VMC,1396009,129754885,2026-04-21,cover_page,34416549004.0,Vulcan Materials Company,Materials
-VRSK,1442145,131021840,2026-04-24,cover_page,42587525686.0,Verisk Analytics,Industrials
-WELL,766704,705914450,2026-04-24,cover_page,102303567000.0,Welltower,Real Estate
+symbol,cik,shares,shares_date,shares_basis,public_float_usd,public_float_date,name,sector
+A,1090872,281521821,2026-12-10,cover_page,25900000000.0,2026-04-30,Agilent Technologies,Health Care
+AAPL,320193,14532182000,2026-10-23,cover_page,3647099000000.0,2026-03-27,Apple Inc.,Information Technology
+ABBV,1551152,1767616306,2026-10-26,cover_page,325061294916.0,2025-06-30,AbbVie,Health Care
+ABNB,1559720,600000000,2026-09-30,diluted_weighted_avg,56200000000.0,2025-06-30,Airbnb,Consumer Discretionary
+ABT,1800,1731941601,2026-09-30,cover_page,232169255381.0,2025-06-30,Abbott Laboratories,Health Care
+ACGL,947484,325525336,2026-10-29,cover_page,33000000000.0,2025-06-30,Arch Capital Group,Financials
+ACN,1467373,637016143,2010-03-19,cover_page,128329638991.0,2026-02-27,Accenture,Information Technology
+ADBE,796343,389200000,2026-09-18,cover_page,144940000000.0,2025-05-30,Adobe Inc.,Information Technology
+ADI,6281,482676413,2026-10-31,cover_page,163454000000.0,2026-05-02,Analog Devices,Information Technology
+ADM,7084,475919192,2026-10-30,cover_page,25200000000.0,2025-06-30,Archer Daniels Midland,Consumer Staples
+ADP,8670,394759432,2026-10-27,cover_page,103569897016.0,2025-12-31,Automatic Data Processing,Industrials
+ADSK,769397,208000000,2026-11-19,cover_page,64500000000.0,2025-07-31,Autodesk,Information Technology
+AEE,1002910,276843251,2026-07-30,cover_page,25948493142.0,2025-06-30,Ameren,Utilities
+AEP,4904,544104955,2026-05-05,cover_page,56119786438.0,2025-06-30,American Electric Power,Utilities
+AFL,4977,494607060,2026-10-27,cover_page,56035389963.0,2025-06-30,Aflac,Financials
+AIG,5272,518438878,2026-10-29,cover_page,47910000000.0,2025-06-30,American International Group,Financials
+AIZ,1267238,49066851,2026-10-30,cover_page,9930000000.0,2025-06-30,Assurant,Financials
+AJG,354190,256400000,2026-10-30,cover_page,71117000000.0,2025-06-30,Arthur J. Gallagher & Co.,Financials
+AKAM,1086222,144229175,2026-11-02,cover_page,11183900000.0,2025-06-30,Akamai Technologies,Information Technology
+ALB,915913,118009849,2026-10-28,cover_page,7400000000.0,2025-06-30,Albemarle Corporation,Materials
+ALGN,1097149,70487053,2026-10-30,cover_page,11100000000.0,2025-06-30,Align Technology,Health Care
+ALL,899051,247449496,2026-10-19,cover_page,52830000000.0,2025-06-30,Allstate,Financials
+ALLE,1579241,84321432,2026-10-19,cover_page,12300000000.0,2025-06-30,Allegion,Industrials
+AMAT,6951,787127571,2026-12-04,cover_page,330127436472.0,2026-04-26,Applied Materials,Information Technology
+AMCR,1748790,462345690,2026-11-03,cover_page,19300000000.0,2025-12-31,Amcor,Materials
+AMD,2488,1640087251,2026-10-28,cover_page,232300000000.0,2024-06-28,Advanced Micro Devices,Information Technology
+AME,1037868,229317998,2026-10-29,cover_page,41800000000.0,2025-06-30,Ametek,Industrials
+AMGN,318154,540911490,2026-10-29,cover_page,150100000000.0,2025-06-30,Amgen,Health Care
+AMP,820027,86812469,2026-10-24,cover_page,50300000000.0,2025-06-30,Ameriprise Financial,Financials
+AMT,1053507,463763555,2026-10-20,cover_page,103400000000.0,2025-06-30,American Tower,Real Estate
+AMZN,1018724,10813138306,2026-10-21,cover_page,2118061430046.0,2025-06-30,Amazon,Consumer Discretionary
+ANET,1596532,1263402335,2026-10-29,cover_page,105600000000.0,2025-06-30,Arista Networks,Information Technology
+AON,315293,212157176,2026-10-27,cover_page,76965213677.0,2025-06-30,Aon plc,Financials
+AOS,91142,75732188,2015-08-05,cover_page,,,A. O. Smith,Industrials
+APA,1841666,335756005,2026-10-31,cover_page,6561964169.0,2025-06-30,APA Corporation,Energy
+APD,2969,222693409,2026-10-31,cover_page,63400000000.0,2026-03-31,Air Products,Materials
+APH,820313,2469261188,2026-10-27,cover_page,106029000000.0,2025-06-30,Amphenol,Information Technology
+APO,1858681,590432584,2026-11-03,cover_page,58394760022.0,2025-06-30,Apollo Global Management,Financials
+APP,1751008,331322000,2026-09-30,balance_sheet,102700000000.0,2025-06-30,AppLovin,Communication Services
+APTV,1521332,202430074,2026-10-30,cover_page,14783719749.0,2025-06-30,Aptiv,Consumer Discretionary
+ARE,1035443,174160645,2026-10-15,cover_page,12400000000.0,2025-06-30,Alexandria Real Estate Equities,Real Estate
+ARES,1176948,103332418,2019-04-29,cover_page,326653262.0,2025-06-30,Ares Management,Financials
+ATO,731802,170210681,2026-11-13,cover_page,30662144969.0,2026-03-31,Atmos Energy,Utilities
+AVGO,1730168,4783976303,2026-11-27,cover_page,2000000000000.0,2026-05-01,Broadcom,Information Technology
+AVY,8818,75511437,2026-10-31,cover_page,13600000000.0,2025-06-27,Avery Dennison,Materials
+AWK,1410636,199104661,2026-10-19,cover_page,23779400000.0,2025-06-30,American Water Works,Utilities
+AXON,1069183,81432712,2026-10-30,cover_page,62200000000.0,2025-06-30,Axon Enterprise,Industrials
+AXP,4962,670552018,2026-10-15,cover_page,221800000000.0,2025-06-30,American Express,Financials
+AZO,866787,15891531,2026-12-11,cover_page,62188111016.0,2026-02-14,AutoZone,Consumer Discretionary
+BA,12927,792449940,2026-10-20,cover_page,158300000000.0,2025-06-30,Boeing,Industrials
+BAC,70858,6900209006,2026-10-29,cover_page,351903673230.0,2025-06-30,Bank of America,Financials
+BALL,9389,260291542,2026-10-30,cover_page,15260000000.0,2025-06-30,Ball Corporation,Materials
+BAX,10456,517348188,2026-10-22,cover_page,16000000000.0,2025-06-30,Baxter International,Health Care
+BBY,764478,208672334,2026-11-30,cover_page,11900000000.0,2025-08-01,Best Buy,Consumer Discretionary
+BDX,10795,271102845,2026-10-31,cover_page,43251060157.0,2026-03-31,Becton Dickinson,Health Care
+BE,1664703,295656689,2026-10-19,cover_page,3900000000.0,2025-06-30,Bloom Energy,Industrials
+BEN,38777,511156481,2026-10-31,cover_page,7100000000.0,2026-03-31,Franklin Resources,Financials
+BF.B,14693,472669000,2025-04-30,balance_sheet,9000000000.0,2026-04-30,Brown–Forman,Consumer Staples
+BG,1996862,192143784,2026-10-27,cover_page,10701000000.0,2025-06-30,Bunge Global,Consumer Staples
+BIIB,875045,147820223,2026-10-26,cover_page,18378285308.0,2025-06-30,Biogen,Health Care
+BKNG,1075531,743701257,2026-10-26,cover_page,187400000000.0,2025-06-30,Booking Holdings,Consumer Discretionary
+BKR,1701605,993078473,2026-10-26,cover_page,37733037083.0,2025-06-30,Baker Hughes,Energy
+BLK,2012383,154926181,2025-04-30,cover_page,159000000000.0,2025-06-30,BlackRock,Financials
+BMY,14272,2044085831,2026-10-21,cover_page,94188864457.0,2025-06-30,Bristol Myers Squibb,Health Care
+BNY,1390777,672898490,2026-09-30,cover_page,64230991381.0,2025-06-30,BNY Mellon,Financials
+BR,1383312,113106236,2026-10-29,cover_page,25945139278.0,2025-12-31,Broadridge Financial Solutions,Industrials
+BRK.B,1067983,941481,2011-04-29,cover_page,902700000000.0,2025-06-30,Berkshire Hathaway,Financials
+BRO,79282,331691829,2026-10-23,cover_page,31616025136.0,2025-06-30,Brown & Brown,Financials
+BSX,885725,1449473222,2026-10-29,cover_page,158700000000.0,2025-06-30,Boston Scientific,Health Care
+BX,1393818,751115317,2026-10-30,cover_page,108900000000.0,2025-06-30,Blackstone Inc.,Financials
+BXP,1037540,159661556,2026-07-31,cover_page,10663223539.0,2025-06-30,"BXP, Inc.",Real Estate
+C,831001,1749319009,2026-01-31,cover_page,156200000000.0,2025-06-30,Citigroup,Financials
+CAH,721371,231136655,2026-10-31,cover_page,48192692777.0,2025-12-31,Cardinal Health,Health Care
+CARR,1783180,818160206,2026-10-15,cover_page,58500000000.0,2025-06-30,Carrier Global,Industrials
+CASY,726958,36889050,2026-12-02,cover_page,19100000000.0,2025-10-31,Casey's,Consumer Staples
+CAT,18230,457594174,2026-09-30,cover_page,180900000000.0,2025-12-31,Caterpillar Inc.,Industrials
+CB,896159,382079222,2026-10-20,cover_page,115000000000.0,2025-06-30,Chubb Limited,Financials
+CBOE,1374310,104330235,2026-10-23,cover_page,24400000000.0,2025-06-30,Cboe Global Markets,Financials
+CBRE,1138118,288196254,2026-10-20,cover_page,41500000000.0,2025-06-30,CBRE Group,Real Estate
+CCI,1051470,425481189,2026-11-02,cover_page,44700000000.0,2025-06-30,Crown Castle,Real Estate
+CCL,815097,1344610129,2026-09-22,cover_page,25100000000.0,2025-05-31,Carnival Corporation,Consumer Discretionary
+CDNS,813672,274379000,2026-09-30,cover_page,83968000000.0,2025-06-30,Cadence Design Systems,Information Technology
+CDW,1402057,124809323,2026-10-30,cover_page,23377000000.0,2025-06-30,CDW Corporation,Information Technology
+CEG,1868275,354307379,2026-07-31,cover_page,100560269473.0,2025-06-30,Constellation Energy,Utilities
+CF,1324404,146284911,2026-11-02,cover_page,14796888341.0,2025-06-30,CF Industries,Materials
+CFG,759944,419195029,2026-10-23,cover_page,19237809260.0,2025-06-30,Citizens Financial Group,Financials
+CHD,313927,236032052,2026-10-28,cover_page,22900000000.0,2025-06-30,Church & Dwight,Consumer Staples
+CHRW,1043277,115941629,2026-10-28,cover_page,11317245827.0,2025-06-30,C.H. Robinson,Industrials
+CHTR,1091667,270927828,2016-06-30,cover_page,37100000000.0,2025-06-30,Charter Communications,Communication Services
+CI,1739940,263502561,2026-10-30,cover_page,88000000000.0,2025-06-30,Cigna,Health Care
+CIEN,936395,141751120,2026-12-04,cover_page,75700000000.0,2026-05-01,Ciena,Information Technology
+CINF,20286,153510324,2026-10-22,cover_page,22846561651.0,2025-06-30,Cincinnati Financial,Financials
+CL,21665,794920513,2026-09-30,cover_page,73400000000.0,2025-06-30,Colgate-Palmolive,Consumer Staples
+CLX,21076,121147396,2026-10-19,cover_page,19900000000.0,2024-12-31,Clorox,Consumer Staples
+CMCSA,1166691,2063073161,2009-12-31,cover_page,130745000000.0,2025-06-30,Comcast,Communication Services
+CME,1156375,66643583,2010-02-17,cover_page,98900000000.0,2025-06-30,CME Group,Financials
+CMG,1058090,1264975000,2026-10-26,cover_page,64000000000.0,2025-06-30,Chipotle Mexican Grill,Consumer Discretionary
+CMI,26172,137077890,2026-09-30,cover_page,45100000000.0,2025-06-30,Cummins,Industrials
+CMS,811156,313577136,2026-07-13,cover_page,20644000000.0,2025-06-30,CMS Energy,Utilities
+CNC,1071739,495068000,2026-10-23,cover_page,26700000000.0,2025-06-30,Centene Corporation,Health Care
+CNP,1130310,654169480,2026-04-15,cover_page,23867105630.0,2025-06-30,CenterPoint Energy,Utilities
+COF,927628,601533153,2026-09-30,cover_page,135200000000.0,2025-06-30,Capital One,Financials
+COHR,820318,196958669,2026-11-02,cover_page,34498305389.0,2025-12-31,Coherent Corp.,Information Technology
+COIN,1679788,264756000,2026-09-30,balance_sheet,74200000000.0,2025-06-30,Coinbase,Financials
+COO,711404,187228995,2026-11-30,cover_page,12200000000.0,2026-04-30,Cooper Companies (The),Health Care
+COP,1163165,1182335057,2026-09-30,cover_page,112000000000.0,2025-06-30,ConocoPhillips,Energy
+COR,1140859,190379777,2026-10-31,cover_page,43773248031.0,2026-03-31,Cencora,Health Care
+COST,909832,443773236,2026-12-09,cover_page,451600000000.0,2026-02-15,Costco,Consumer Staples
+CPAY,1175454,63971827,2026-10-30,cover_page,22608739528.0,2025-06-30,Corpay,Financials
+CPRT,900075,872262440,2026-12-08,cover_page,35722169296.0,2026-01-31,Copart,Industrials
+CPT,906345,100069681,2026-10-30,cover_page,11980283165.0,2025-06-30,Camden Property Trust,Real Estate
+CRH,849395,665230751,2026-10-19,cover_page,61825009498.0,2025-06-30,CRH plc,Materials
+CRL,1100682,47917467,2026-10-24,cover_page,7322905711.0,2025-06-28,Charles River Laboratories,Health Care
+CRM,1108524,796000000,2026-11-27,cover_page,191800000000.0,2025-07-31,Salesforce,Information Technology
+CRWD,1535527,1030596521,2026-11-19,cover_page,109300000000.0,2025-07-31,CrowdStrike,Information Technology
+CSCO,858877,3942448184,2026-11-12,cover_page,294500000000.0,2026-01-23,Cisco,Information Technology
+CSGP,1057352,402337328,2026-10-26,cover_page,33900000000.0,2025-06-30,CoStar Group,Real Estate
+CSX,277948,1843398210,2026-09-30,cover_page,61000000000.0,2025-06-30,CSX Corporation,Industrials
+CTAS,723254,397075093,2026-09-30,cover_page,74381019287.0,2025-11-30,Cintas,Industrials
+CTSH,1058290,447030425,2026-10-23,cover_page,38100000000.0,2025-06-30,Cognizant,Information Technology
+CVNA,1690820,740051000,2026-09-30,diluted_weighted_avg,43800000000.0,2025-06-30,Carvana,Consumer Discretionary
+CVS,64803,1279474188,2026-10-28,cover_page,86382523283.0,2025-06-30,CVS Health,Health Care
+CVX,93410,1965421686,2026-09-30,cover_page,247400000000.0,2025-06-30,Chevron Corporation,Energy
+D,715957,879455403,2026-04-24,cover_page,48200000000.0,2025-06-30,Dominion Energy,Utilities
+DAL,27904,657912380,2026-09-30,cover_page,32100000000.0,2025-06-30,Delta Air Lines,Industrials
+DASH,1792789,440658000,2026-09-30,diluted_weighted_avg,90800000000.0,2025-06-30,DoorDash,Consumer Discretionary
+DD,1666700,132532338,2026-10-30,cover_page,12000000000.0,2025-06-30,DuPont,Industrials
+DDOG,1561550,78180606,2018-12-31,balance_sheet,43000000000.0,2025-06-30,Datadog,Information Technology
+DE,315189,269615382,2026-11-27,cover_page,155739232281.0,2026-05-01,Deere & Company,Industrials
+DECK,910521,133479987,2026-10-08,cover_page,14764483936.0,2025-09-30,Deckers Brands,Consumer Discretionary
+DELL,1571996,631000000,2026-10-30,balance_sheet,39200000000.0,2025-08-01,Dell Technologies,Information Technology
+DG,29534,218388799,2026-12-01,cover_page,21100000000.0,2025-08-01,Dollar General,Consumer Staples
+DGX,1022079,110019073,2026-10-15,cover_page,20000000000.0,2025-06-30,Quest Diagnostics,Health Care
+DHI,882184,267595589,2026-11-12,cover_page,38800000000.0,2026-03-31,D. R. Horton,Consumer Discretionary
+DHR,313616,703530815,2026-10-15,cover_page,125900000000.0,2025-06-30,Danaher Corporation,Health Care
+DIS,1744489,1708029668,2026-11-11,cover_page,161300000000.0,2026-03-28,Walt Disney Company (The),Communication Services
+DLR,1297996,351406070,2026-04-29,cover_page,59000000000.0,2025-06-30,Digital Realty,Real Estate
+DLTR,935703,185919516,2026-11-20,cover_page,21898064491.0,2024-08-02,Dollar Tree,Consumer Staples
+DOC,765880,689543752,2026-10-30,cover_page,9400000000.0,2025-06-30,Healthpeak Properties,Real Estate
+DOV,29905,133007687,2026-10-16,cover_page,25034983332.0,2025-06-30,Dover Corporation,Industrials
+DOW,1751788,723881907,2026-09-30,cover_page,18700000000.0,2025-06-30,Dow Inc.,Materials
+DPZ,1286681,32896056,2026-10-06,cover_page,15285523540.0,2025-06-15,Domino's,Consumer Discretionary
+DRI,940944,113143224,2026-09-21,cover_page,20084300000.0,2025-11-21,Darden Restaurants,Consumer Discretionary
+DTE,936340,208028313,2026-03-31,cover_page,27300000000.0,2025-06-30,DTE Energy,Utilities
+DUK,1326160,779596217,2026-04-30,cover_page,91703190830.0,2025-06-30,Duke Energy,Utilities
+DVA,927066,62900000,2026-10-27,cover_page,10600000000.0,2025-06-30,DaVita,Health Care
+DVN,1090012,1139714310,2026-10-23,cover_page,20200000000.0,2025-06-30,Devon Energy,Energy
+DXCM,1093557,372950922,2026-10-22,cover_page,34200000000.0,2025-06-30,Dexcom,Health Care
+EBAY,1065088,439000000,2026-10-23,cover_page,34086444146.0,2025-06-30,eBay Inc.,Consumer Discretionary
+ECHO,1415404,47687039,2020-09-30,balance_sheet,3741000000.0,2025-06-30,EchoStar,Communication Services
+ECL,31462,280467785,2026-09-30,cover_page,67088288734.0,2025-06-30,Ecolab,Materials
+ED,1047862,371133760,2026-10-31,cover_page,36200000000.0,2025-06-30,Consolidated Edison,Utilities
+EFX,33185,117017174,2026-10-09,cover_page,32108903494.0,2025-06-30,Equifax,Industrials
+EG,1095073,37042996,2026-10-23,cover_page,14300000000.0,2025-06-30,Everest Group,Financials
+EIX,827052,384787221,2026-10-22,cover_page,19800000000.0,2025-06-30,Edison International,Utilities
+EL,1001250,366100000,2026-09-30,diluted_weighted_avg,26000000000.0,2025-12-31,Estée Lauder Companies (The),Consumer Staples
+ELV,1156039,216055891,2026-10-15,cover_page,87349478366.0,2025-06-30,Elevance Health,Health Care
+EME,105634,43782004,2026-10-23,cover_page,17258000000.0,2025-06-30,Emcor,Industrials
+EMR,32604,548600000,2026-10-31,cover_page,73200000000.0,2026-03-31,Emerson Electric,Industrials
+EOG,821189,518484224,2026-10-29,cover_page,65231000000.0,2025-06-30,EOG Resources,Energy
+EQIX,1101239,98988318,2026-10-27,cover_page,77800000000.0,2025-06-30,Equinix,Real Estate
+EQT,33213,625549000,2026-10-20,cover_page,34700000000.0,2025-06-30,EQT Corporation,Energy
+ERIE,922621,2542,2021-06-30,diluted_weighted_avg,8700000000.0,2025-06-30,Erie Indemnity,Financials
+ES,72741,376674754,2026-07-31,cover_page,23590442517.0,2025-06-30,Eversource Energy,Utilities
+ESS,920522,64268439,2026-07-23,cover_page,18100000000.0,2025-06-30,Essex Property Trust,Real Estate
+ETN,1551182,388500000,2026-09-30,cover_page,139000000000.0,2025-06-30,Eaton Corporation,Industrials
+ETR,65984,457832070,2026-03-31,cover_page,37100000000.0,2025-06-30,Entergy,Utilities
+EVRG,1711269,230513025,2026-04-30,cover_page,15667375144.0,2025-06-30,Evergy,Utilities
+EW,1099800,575000000,2026-10-31,cover_page,45899189298.0,2025-06-30,Edwards Lifesciences,Health Care
+EXC,1109357,1023208142,2026-03-31,cover_page,43835664870.0,2025-06-30,Exelon,Utilities
+EXE,895126,230957348,2026-10-20,cover_page,19600000000.0,2025-06-30,Expand Energy,Energy
+EXPD,746515,129110669,2026-10-30,cover_page,15362848688.0,2025-06-30,Expeditors International,Industrials
+EXPE,1324424,113122000,2026-09-30,balance_sheet,19967985000.0,2025-06-30,Expedia Group,Consumer Discretionary
+EXR,1289490,208719831,2026-10-23,cover_page,30991880775.0,2025-06-30,Extra Space Storage,Real Estate
+F,37996,3727332952,2011-04-28,cover_page,42411872532.0,2025-06-30,Ford Motor Company,Consumer Discretionary
+FANG,1539838,279167841,2026-10-30,cover_page,25800000000.0,2025-06-30,Diamondback Energy,Energy
+FAST,815556,1147301488,2026-10-13,cover_page,48111881160.0,2025-06-30,Fastenal,Industrials
+FCX,831259,1434936034,2026-10-31,cover_page,61900000000.0,2025-06-30,Freeport-McMoRan,Materials
+FDS,1013237,35255660,2026-10-15,cover_page,7928656331.0,2026-02-27,FactSet,Financials
+FDX,1048911,234199353,2026-10-26,cover_page,64600000000.0,2025-11-30,FedEx,Industrials
+FDXF,2082247,149521266,2026-10-27,cover_page,,,FedEx Freight,Industrials
+FE,1031296,578431175,2026-03-31,cover_page,23208851454.0,2025-06-30,FirstEnergy,Utilities
+FERG,2011641,193648602,2026-11-02,cover_page,42870902857.0,2025-06-30,Ferguson Enterprises,Industrials
+FFIV,1048695,56936090,2026-11-12,cover_page,15784718557.0,2026-03-31,"F5, Inc.",Information Technology
+FICO,814547,21380929,2026-10-23,cover_page,20917349525.0,2026-03-31,Fair Isaac,Information Technology
+FIS,1136893,515470244,2026-11-02,cover_page,42560250917.0,2025-06-30,Fidelity National Information Services,Financials
+FISV,798354,532047720,2026-10-30,cover_page,93881636110.0,2025-06-30,Fiserv,Financials
+FITB,35527,903645765,2026-10-31,cover_page,23900000000.0,2025-06-30,Fifth Third Bancorp,Financials
+FIX,1035983,34985904,2026-10-16,cover_page,18640000000.0,2025-06-30,Comfort Systems USA,Industrials
+FLEX,866374,369460804,2026-10-23,cover_page,21100000000.0,2025-09-26,Flex Ltd.,Information Technology
+FOX,1754301,1,2019-03-18,cover_page,,,Fox Corporation (Class B),Communication Services
+FOXA,1754301,1,2019-03-18,cover_page,,,Fox Corporation (Class A),Communication Services
+FRT,34903,86389197,2026-04-28,cover_page,8200000000.0,2025-06-30,Federal Realty Investment Trust,Real Estate
+FSLR,1274494,107481151,2026-10-23,cover_page,17700000000.0,2025-06-30,First Solar,Information Technology
+FTNT,1262039,734709741,2026-10-27,cover_page,56846175983.0,2025-06-30,Fortinet,Information Technology
+FTV,1659166,297644456,2026-10-23,cover_page,18200000000.0,2025-06-27,Fortive,Industrials
+GD,40533,270223709,2026-10-04,cover_page,69581612877.0,2025-06-29,General Dynamics,Industrials
+GDDY,1609711,121274701,2026-10-23,cover_page,24900000000.0,2025-06-30,GoDaddy,Information Technology
+GE,40545,1033351921,2026-09-30,cover_page,270200000000.0,2025-06-30,GE Aerospace,Industrials
+GEHC,1932393,452137831,2026-10-21,cover_page,34000000000.0,2025-06-30,GE HealthCare,Health Care
+GEN,849399,593276080,2026-10-26,cover_page,15555822937.0,2025-10-03,Gen Digital,Information Technology
+GEV,1996810,264677066,2026-09-30,cover_page,144000000000.0,2025-06-30,GE Vernova,Industrials
+GILD,882095,1240338614,2026-10-23,cover_page,103200000000.0,2025-06-30,Gilead Sciences,Health Care
+GIS,40704,534890109,2026-12-10,cover_page,25787000000.0,2025-11-21,General Mills,Consumer Staples
+GL,320335,75439736,2026-10-30,cover_page,10000000000.0,2025-06-30,Globe Life,Financials
+GLW,24741,861401106,2026-10-23,cover_page,45000000000.0,2025-06-30,Corning Inc.,Information Technology
+GM,1467858,843549423,2026-10-09,cover_page,47000000000.0,2025-06-30,General Motors,Consumer Discretionary
+GNRC,1474735,58988982,2026-10-30,cover_page,8000000000.0,2025-06-30,Generac,Industrials
+GOOG,1652044,12294000000,2026-09-30,balance_sheet,1900000000000.0,2025-06-30,Alphabet Inc. (Class C),Communication Services
+GOOGL,1652044,12294000000,2026-09-30,balance_sheet,1900000000000.0,2025-06-30,Alphabet Inc. (Class A),Communication Services
+GPC,40987,137864682,2026-10-16,cover_page,16900000000.0,2025-06-30,Genuine Parts Company,Consumer Discretionary
+GPN,1123360,264635810,2026-10-30,cover_page,19310238934.0,2025-06-30,Global Payments,Financials
+GRMN,1121788,192695298,2026-10-23,cover_page,34219000000.0,2025-06-27,Garmin,Consumer Discretionary
+GS,886982,288434583,2026-10-16,cover_page,213200000000.0,2025-06-30,Goldman Sachs,Financials
+GWW,277135,46814148,2026-10-28,cover_page,41053116330.0,2025-06-30,W. W. Grainger,Industrials
+HAL,45012,827126342,2026-10-16,cover_page,15200000000.0,2025-06-30,Halliburton,Energy
+HAS,46080,139862589,2026-10-23,cover_page,10300000000.0,2025-06-27,Hasbro,Consumer Discretionary
+HBAN,49196,2015387251,2026-09-30,cover_page,24100000000.0,2025-06-30,Huntington Bancshares,Financials
+HCA,860730,208892500,2026-10-26,cover_page,63269000000.0,2025-06-30,HCA Healthcare,Health Care
+HD,354950,997852247,2026-11-17,cover_page,371800000000.0,2025-08-01,Home Depot (The),Consumer Discretionary
+HIG,874766,267413397,2026-10-23,cover_page,36000000000.0,2025-06-30,Hartford (The),Financials
+HII,1501585,39406060,2026-10-23,cover_page,9475000000.0,2025-06-30,Huntington Ingalls Industries,Industrials
+HLT,1585689,222504355,2026-10-22,cover_page,61525000000.0,2025-06-30,Hilton Worldwide,Consumer Discretionary
+HON,773840,317358518,2026-09-30,cover_page,145300000000.0,2025-06-30,Honeywell Technologies,Industrials
+HONA,2089271,317031836,2026-09-26,cover_page,,,Honeywell Aerospace,Industrials
+HOOD,1783879,232609957,2021-06-30,balance_sheet,71300000000.0,2025-06-30,Robinhood Markets,Financials
+HPE,1645590,1313576841,2026-12-07,cover_page,37932000000.0,2026-04-30,Hewlett Packard Enterprise,Information Technology
+HPQ,47217,885813597,2026-12-01,cover_page,19075759613.0,2026-04-30,HP Inc.,Information Technology
+HRL,48465,550963000,2026-10-25,diluted_weighted_avg,6282281351.0,2026-04-26,Hormel Foods,Consumer Staples
+HSIC,1000228,110538542,2026-10-26,cover_page,8885457000.0,2025-06-28,Henry Schein,Health Care
+HST,1070750,685156063,2026-11-04,cover_page,10405713884.0,2025-06-30,Host Hotels & Resorts,Real Estate
+HSY,47111,223805223,2014-02-07,cover_page,24680833539.0,2025-06-27,Hershey Company (The),Consumer Staples
+HUBB,48898,52835035,2026-10-22,cover_page,21586750695.0,2025-06-30,Hubbell Incorporated,Industrials
+HUM,49071,120103250,2026-09-30,cover_page,29182689695.0,2025-06-30,Humana,Health Care
+HWM,4281,397660490,2026-10-26,cover_page,75000000000.0,2025-06-30,Howmet Aerospace,Industrials
+IBKR,1381197,42231651,2011-05-06,cover_page,23755862670.0,2025-06-30,Interactive Brokers,Financials
+IBM,51143,945120805,2026-09-30,cover_page,274500000000.0,2025-06-30,IBM,Information Technology
+ICE,1571949,558858412,2026-10-26,cover_page,104400000000.0,2025-06-30,Intercontinental Exchange,Financials
+IDXX,874716,78786265,2026-10-28,cover_page,42899749759.0,2025-06-30,Idexx Laboratories,Health Care
+IEX,832101,73452801,2026-10-23,cover_page,13228549364.0,2025-06-30,IDEX Corporation,Industrials
+IFF,51253,250391293,2026-10-30,cover_page,18848336277.0,2025-06-30,International Flavors & Fragrances,Materials
+ILMN,1110803,151200000,2026-10-23,cover_page,9200000000.0,2025-06-29,"Illumina, Inc.",Health Care
+INCY,879169,203832492,2026-10-22,cover_page,11200000000.0,2025-06-30,Incyte,Health Care
+INTC,50863,5315000000,2026-10-23,cover_page,99300000000.0,2025-06-27,Intel,Information Technology
+INTU,896878,264015000,2026-11-12,cover_page,135600000000.0,2026-01-30,Intuit,Information Technology
+INVH,1687229,576154556,2026-10-28,cover_page,20100000000.0,2025-06-30,Invitation Homes,Real Estate
+IP,51434,529602540,2026-10-30,cover_page,24671507117.0,2025-06-30,International Paper,Materials
+IQV,1478242,164800000,2026-10-20,cover_page,26500000000.0,2025-06-30,IQVIA,Health Care
+IR,1699150,384019778,2026-10-23,cover_page,33000000000.0,2025-06-30,Ingersoll Rand,Industrials
+IRM,1020569,297833786,2026-10-30,cover_page,29800000000.0,2025-06-30,Iron Mountain,Real Estate
+ISRG,1035267,346643718,2026-10-15,cover_page,193900000000.0,2025-06-30,Intuitive Surgical,Health Care
+IT,749251,63081351,2026-10-30,cover_page,30300000000.0,2025-06-30,Gartner,Information Technology
+ITW,49826,284200000,2026-09-30,cover_page,71900000000.0,2025-06-30,Illinois Tool Works,Industrials
+IVZ,914208,439528938,2026-09-30,cover_page,5700000000.0,2025-06-30,Invesco,Financials
+J,52988,116151741,2026-11-16,cover_page,14800000000.0,2026-03-27,Jacobs Solutions,Industrials
+JBHT,728535,93218722,2026-09-30,cover_page,10900000000.0,2025-06-30,J.B. Hunt,Industrials
+JBL,898293,102974470,2026-10-20,cover_page,24000000000.0,2026-02-28,Jabil,Information Technology
+JCI,833444,600199736,2026-10-31,cover_page,79900000000.0,2026-03-31,Johnson Controls,Industrials
+JKHY,779152,69618713,2026-10-23,cover_page,13092756060.0,2025-12-31,Jack Henry & Associates,Financials
+JNJ,200406,2407310266,2026-10-15,cover_page,367000000000.0,2025-06-29,Johnson & Johnson,Health Care
+JPM,19617,2655609509,2026-09-30,cover_page,794433813496.0,2025-06-30,JPMorgan Chase,Financials
+KDP,1418135,1360948350,2026-11-05,cover_page,44800000000.0,2025-06-30,Keurig Dr Pepper,Consumer Staples
+KEY,91576,1055979769,2026-10-30,cover_page,19378924449.0,2025-06-30,KeyCorp,Financials
+KEYS,1601046,170360410,2026-12-10,cover_page,39000000000.0,2026-04-30,Keysight Technologies,Information Technology
+KHC,1637459,1183828946,2026-10-31,cover_page,22000000000.0,2025-06-28,Kraft Heinz,Consumer Staples
+KIM,879101,670789373,2026-07-28,cover_page,14200000000.0,2025-06-30,Kimco Realty,Real Estate
+KKR,1404912,892139534,2026-11-06,cover_page,91100000000.0,2025-06-30,KKR & Co.,Financials
+KLAC,319201,1302962435,2026-10-26,cover_page,159300000000.0,2025-12-31,KLA Corporation,Information Technology
+KMB,55785,332614474,2026-10-29,cover_page,42800000000.0,2025-06-30,Kimberly-Clark,Consumer Staples
+KMI,1506307,2227715229,2026-10-22,cover_page,57054291328.0,2025-06-30,Kinder Morgan,Energy
+KO,21344,4301902335,2026-10-26,cover_page,300552956545.0,2025-06-27,Coca-Cola Company (The),Consumer Staples
+KR,56873,582895608,2026-12-08,cover_page,46100000000.0,2025-08-16,Kroger,Consumer Staples
+L,60086,202225230,2026-10-30,cover_page,15362000000.0,2025-06-30,Loews Corporation,Financials
+LDOS,1336920,121994697,2026-10-27,cover_page,21002965945.0,2025-07-04,Leidos,Industrials
+LEN,920760,240990000,2026-08-31,diluted_weighted_avg,24643058075.0,2025-05-31,Lennar,Consumer Discretionary
+LH,920148,81200000,2026-10-29,cover_page,21700000000.0,2025-06-30,Labcorp,Health Care
+LHX,202058,186200733,2026-10-23,cover_page,46020545333.0,2025-06-27,L3Harris,Industrials
+LII,1069202,34208431,2026-10-21,cover_page,18200000000.0,2025-06-30,Lennox International,Industrials
+LIN,1707925,459083779,2026-09-30,cover_page,220000000000.0,2025-06-30,Linde plc,Materials
+LITE,1633978,90700000,2026-10-28,cover_page,16469000000.0,2025-12-26,Lumentum,Information Technology
+LLY,59478,940745031,2026-10-26,cover_page,807887000000.0,2025-06-30,Lilly (Eli),Health Care
+LMT,936468,231004640,2026-10-19,cover_page,106500000000.0,2025-06-27,Lockheed Martin,Industrials
+LNT,352541,258277037,2026-03-31,cover_page,15500000000.0,2025-06-30,Alliant Energy,Utilities
+LOW,60667,561047916,2026-11-23,cover_page,126900000000.0,2025-08-01,Lowe's,Consumer Discretionary
+LRCX,707549,1249171000,2026-10-20,cover_page,178309002956.0,2025-12-28,Lam Research,Information Technology
+LULU,1397187,102801615,2026-12-02,cover_page,17576000000.0,2025-08-01,Lululemon Athletica,Consumer Discretionary
+LUV,92380,489602380,2026-10-21,cover_page,16890396912.0,2025-06-30,Southwest Airlines,Industrials
+LVS,1300514,626990133,2026-10-21,cover_page,13023793216.0,2025-06-30,Las Vegas Sands,Consumer Discretionary
+LYB,1489393,323242496,2026-10-28,cover_page,14800000000.0,2025-06-30,LyondellBasell,Materials
+LYV,1335258,235696543,2026-10-29,cover_page,24100000000.0,2025-06-30,Live Nation Entertainment,Communication Services
+MA,1141391,122530193,2010-10-27,cover_page,505000000000.0,2025-06-30,Mastercard,Financials
+MAA,912595,116384802,2026-04-27,cover_page,11900000000.0,2025-06-30,Mid-America Apartment Communities,Real Estate
+MAR,1048286,257504397,2026-10-26,cover_page,61232412426.0,2025-06-30,Marriott International,Consumer Discretionary
+MAS,62996,192769103,2026-09-30,cover_page,13438348177.0,2025-06-30,Masco,Industrials
+MCD,63908,705784744,2026-09-30,cover_page,208464334129.0,2025-06-30,McDonald's,Consumer Discretionary
+MCHP,827054,544223627,2026-10-28,cover_page,34000000000.0,2025-09-30,Microchip Technology,Information Technology
+MCK,927653,115456664,2026-10-30,cover_page,95300000000.0,2025-09-30,McKesson,Health Care
+MCO,1059556,172400000,2026-09-30,cover_page,87000000000.0,2025-06-30,Moody's Corporation,Financials
+MDLZ,1103982,1265838379,2026-10-26,cover_page,87100000000.0,2025-06-30,Mondelez International,Consumer Staples
+MDT,1613103,1226395350,2026-11-27,cover_page,120100000000.0,2025-10-24,Medtronic,Health Care
+MET,1099219,628442143,2026-10-30,cover_page,53600000000.0,2025-06-30,MetLife,Financials
+META,1326801,2568000000,2026-09-30,diluted_weighted_avg,1600000000000.0,2025-06-30,Meta Platforms,Communication Services
+MGM,789570,253010547,2026-10-26,cover_page,5800000000.0,2025-06-30,MGM Resorts,Consumer Discretionary
+MKC,63754,269300000,2026-08-31,diluted_weighted_avg,19353507870.0,2024-05-31,McCormick & Company,Consumer Staples
+MLM,916076,71118485,2026-10-30,cover_page,28822918628.0,2025-06-30,Martin Marietta Materials,Materials
+MMM,66740,516729574,2026-09-30,cover_page,81100000000.0,2025-06-30,3M,Industrials
+MNST,865752,1957511922,2026-10-30,cover_page,56505471480.0,2025-06-30,Monster Beverage,Consumer Staples
+MO,764180,1663436915,2026-10-21,cover_page,98000000000.0,2025-06-30,Altria,Consumer Staples
+MOS,1285785,317903655,2026-10-30,cover_page,11500000000.0,2025-12-31,Mosaic Company (The),Materials
+MPC,1510295,272282280,2026-10-29,cover_page,50600000000.0,2025-06-30,Marathon Petroleum,Energy
+MPWR,1280452,48768000,2026-10-27,cover_page,24700000000.0,2025-06-30,Monolithic Power Systems,Information Technology
+MRK,310158,2465245688,2026-10-31,cover_page,198051000000.0,2025-06-30,Merck & Co.,Health Care
+MRNA,1682852,404620975,2026-10-30,cover_page,9900000000.0,2025-06-30,Moderna,Health Care
+MRSH,62709,475514327,2026-10-12,cover_page,107422546097.0,2025-06-30,Marsh McLennan,Financials
+MRVL,1835632,878200000,2026-11-24,cover_page,64119895583.0,2025-08-01,Marvell Technology,Information Technology
+MS,895421,1563043865,2026-10-30,cover_page,217968854713.0,2025-06-30,Morgan Stanley,Financials
+MSCI,1408198,71500000,2026-10-13,cover_page,43149826814.0,2025-06-30,MSCI,Financials
+MSFT,789019,7426194552,2026-10-22,cover_page,3600000000000.0,2025-12-31,Microsoft,Information Technology
+MSI,68505,165333940,2026-10-30,cover_page,61000000000.0,2025-06-27,Motorola Solutions,Information Technology
+MTB,36270,143434433,2026-10-30,cover_page,29618092321.0,2025-06-30,M&T Bank,Financials
+MTD,1037646,19890405,2026-09-30,cover_page,24200000000.0,2025-06-30,Mettler Toledo,Health Care
+MU,723125,1130655076,2026-12-10,cover_page,368100000000.0,2026-02-26,Micron Technology,Information Technology
+NCLH,1513761,459275445,2026-10-22,cover_page,9000000000.0,2025-06-30,Norwegian Cruise Line Holdings,Consumer Discretionary
+NDAQ,1120193,554962751,2026-10-16,cover_page,40600000000.0,2025-06-30,"Nasdaq, Inc.",Financials
+NDSN,72331,55435108,2026-11-30,cover_page,16048758564.0,2026-04-30,Nordson Corporation,Industrials
+NEE,753308,2085341456,2026-03-31,cover_page,142860484569.0,2025-06-30,NextEra Energy,Utilities
+NEM,1164727,1039193185,2026-10-15,cover_page,64108664771.0,2025-06-30,Newmont,Materials
+NFLX,1065280,4106325903,2026-09-30,cover_page,565657747980.0,2025-06-30,Netflix,Communication Services
+NI,1111711,479668642,2026-10-21,cover_page,18966136571.0,2025-06-30,NiSource,Utilities
+NKE,320187,855351589,2015-07-17,cover_page,80529120635.0,2025-11-28,"Nike, Inc.",Consumer Discretionary
+NOC,1133421,142064489,2026-10-15,cover_page,71500000000.0,2025-06-30,Northrop Grumman,Industrials
+NOW,1373715,1038000000,2026-09-30,cover_page,175700000000.0,2025-06-30,ServiceNow,Information Technology
+NRG,1013871,210021280,2026-10-31,cover_page,26643647974.0,2025-06-30,NRG Energy,Utilities
+NSC,702165,224616686,2026-09-30,cover_page,57481458868.0,2025-06-30,Norfolk Southern,Industrials
+NTAP,1002047,195447354,2026-11-27,cover_page,17100000000.0,2025-10-24,NetApp,Information Technology
+NTRS,73124,181117806,2026-09-30,cover_page,24100000000.0,2025-06-30,Northern Trust,Financials
+NUE,73309,224944177,2026-10-03,cover_page,31440000000.0,2025-06-03,Nucor,Materials
+NVDA,1045810,24000000000,2026-12-07,cover_page,4000000000000.0,2025-07-25,Nvidia,Information Technology
+NVR,906163,2645788,2026-10-31,cover_page,20284815000.0,2025-06-30,"NVR, Inc.",Consumer Discretionary
+NWS,1564708,579000000,2013-06-30,balance_sheet,,,News Corp (Class B),Communication Services
+NWSA,1564708,579000000,2013-06-30,balance_sheet,,,News Corp (Class A),Communication Services
+NXPI,1413447,252052988,2026-10-24,cover_page,54700000000.0,2025-06-27,NXP Semiconductors,Information Technology
+O,726728,950997048,2026-10-28,cover_page,52600000000.0,2025-06-30,Realty Income,Real Estate
+ODFL,878927,206039886,2026-10-30,cover_page,30418290020.0,2025-06-30,Old Dominion,Industrials
+OKE,1039684,630450437,2026-10-19,cover_page,51100000000.0,2025-06-30,Oneok,Energy
+OMC,29989,272847468,2026-10-20,cover_page,13815889740.0,2025-06-30,Omnicom Group,Communication Services
+ON,1097864,389284489,2026-10-28,cover_page,23198209519.0,2025-07-04,ON Semiconductor,Information Technology
+ORCL,1341439,3139447000,2026-12-10,cover_page,346760150000.0,2026-05-31,Oracle Corporation,Information Technology
+ORLY,898173,802048733,2026-11-02,cover_page,63300585790.0,2025-06-30,O'Reilly Automotive,Consumer Discretionary
+OTIS,1781335,380710513,2026-10-15,cover_page,38824474742.0,2025-06-30,Otis Worldwide,Industrials
+OXY,797468,999894745,2026-10-31,cover_page,41400000000.0,2025-06-30,Occidental Petroleum,Energy
+P,1474432,334615174,2026-12-02,cover_page,17000000000.0,2025-08-03,Everpure,Information Technology
+PANW,1327567,821000000,2026-11-11,cover_page,123400000000.0,2026-01-31,Palo Alto Networks,Information Technology
+PAYX,723531,356061443,2026-11-30,cover_page,35959981648.0,2025-11-28,Paychex,Industrials
+PCAR,75362,526505329,2026-10-23,cover_page,49010000000.0,2025-06-30,Paccar,Industrials
+PCG,1004980,2680110496,2026-07-15,cover_page,37246000000.0,2025-06-30,PG&E Corporation,Utilities
+PEG,788784,498420030,2026-07-20,cover_page,41911658020.0,2025-06-30,Public Service Enterprise Group,Utilities
+PEP,77476,1362741092,2026-10-01,cover_page,179000000000.0,2025-06-13,PepsiCo,Consumer Staples
+PFE,78003,5699853733,2026-10-28,cover_page,138000000000.0,2025-06-29,Pfizer,Health Care
+PFG,1126328,212376467,2026-10-22,cover_page,17700000000.0,2025-06-30,Principal Financial Group,Financials
+PG,80424,2317783143,2026-09-30,cover_page,333000000000.0,2025-12-31,Procter & Gamble,Consumer Staples
+PGR,80661,579362175,2026-10-01,cover_page,155911082530.0,2025-06-30,Progressive Corporation,Financials
+PH,76334,126096795,2026-09-30,cover_page,110763388251.0,2025-12-31,Parker Hannifin,Industrials
+PHM,822416,184086754,2026-10-15,cover_page,20700000000.0,2025-06-30,PulteGroup,Consumer Discretionary
+PKG,75677,89094661,2026-10-30,cover_page,16692388603.0,2025-06-30,Packaging Corporation of America,Materials
+PLD,1045609,932338000,2026-04-28,cover_page,97322102425.0,2025-06-30,Prologis,Real Estate
+PLTR,1321655,2409153000,2026-09-30,balance_sheet,299300000000.0,2025-06-30,Palantir Technologies,Information Technology
+PM,1413329,1558655629,2026-10-16,cover_page,283000000000.0,2025-06-30,Philip Morris International,Consumer Staples
+PNC,713676,396778009,2026-10-14,cover_page,73200000000.0,2025-06-30,PNC Financial Services,Financials
+PNR,77360,159654682,2026-09-30,cover_page,16631780229.0,2025-06-30,Pentair,Industrials
+PNW,764622,121201207,2026-10-28,cover_page,10673413436.0,2025-06-30,Pinnacle West Capital,Utilities
+PODD,1145197,69371043,2026-10-27,cover_page,22100000000.0,2025-06-30,Insulet Corporation,Health Care
+PPG,79879,220900000,2026-09-30,cover_page,25642000000.0,2025-06-30,PPG Industries,Materials
+PPL,922224,752350362,2026-04-30,cover_page,25055090846.0,2023-06-30,PPL Corporation,Utilities
+PRU,1137774,343000000,2026-10-30,cover_page,37810000000.0,2025-06-30,Prudential Financial,Financials
+PSA,1393311,186843449,2026-10-19,cover_page,44239441000.0,2025-06-30,Public Storage,Real Estate
+PSX,1534701,390072362,2026-09-30,cover_page,48200000000.0,2025-06-30,Phillips 66,Energy
+PTC,857005,108506261,2026-07-29,cover_page,16429379700.0,2026-03-31,PTC Inc.,Information Technology
+PWR,1050915,150677145,2026-10-26,cover_page,55800000000.0,2025-06-30,Quanta Services,Industrials
+PYPL,1633917,830658298,2026-10-21,cover_page,71300000000.0,2025-06-30,PayPal,Financials
+Q,2058873,209043355,2026-11-02,cover_page,20000000000.0,2025-11-03,Qnity Electronics,Information Technology
+QCOM,804328,1070000000,2026-11-02,cover_page,134000000000.0,2026-03-27,Qualcomm,Information Technology
+RCL,884887,267470925,2026-10-23,cover_page,79100000000.0,2025-06-30,Royal Caribbean Group,Consumer Discretionary
+RDDT,1713445,202186014,2026-09-30,diluted_weighted_avg,21200000000.0,2025-06-30,Reddit,Communication Services
+REG,910606,183096790,2026-04-30,cover_page,12800000000.0,2025-06-30,Regency Centers,Real Estate
+REGN,872589,93955110,2012-07-13,cover_page,54800000000.0,2025-06-30,Regeneron Pharmaceuticals,Health Care
+RF,1281761,848847340,2026-11-06,cover_page,20566150882.0,2025-06-30,Regions Financial Corporation,Financials
+RJF,720005,191128182,2026-11-20,cover_page,28061718046.0,2026-03-31,Raymond James Financial,Financials
+RL,1037038,61100000,2026-09-26,diluted_weighted_avg,11943000000.0,2025-09-26,Ralph Lauren Corporation,Consumer Discretionary
+RMD,943819,140657071,2026-10-26,cover_page,34917180979.0,2025-12-31,ResMed|,Health Care
+ROK,1024478,109758673,2026-10-31,cover_page,39900000000.0,2026-03-31,Rockwell Automation,Industrials
+ROL,84839,478045280,2026-10-12,cover_page,15803310776.0,2025-06-30,"Rollins, Inc.",Industrials
+ROP,882835,99036429,2026-10-28,cover_page,60800000000.0,2025-06-30,Roper Technologies,Information Technology
+ROST,745732,319453110,2026-08-14,cover_page,43685150538.0,2025-08-02,Ross Stores,Consumer Discretionary
+RSG,1060391,304639653,2026-10-22,cover_page,77000000000.0,2025-06-30,Republic Services,Industrials
+RTX,101829,1349440548,2026-09-30,cover_page,195405729090.0,2025-06-30,RTX Corporation,Industrials
+RVTY,31791,111638757,2026-11-06,cover_page,11298522046.0,2024-06-28,Revvity,Health Care
+SBAC,1034054,104427989,2026-10-27,cover_page,25100000000.0,2025-06-30,SBA Communications,Real Estate
+SBUX,829224,1140100000,2026-11-05,cover_page,98900000000.0,2026-03-29,Starbucks,Consumer Discretionary
+SCHW,316709,1726007705,2026-10-30,cover_page,156300000000.0,2025-06-30,Charles Schwab Corporation,Financials
+SHW,89800,241588072,2026-09-30,cover_page,85532942889.0,2025-06-30,Sherwin-Williams,Materials
+SJM,91419,106951351,2026-11-17,cover_page,10590293766.0,2025-10-31,J.M. Smucker Company (The),Consumer Staples
+SKYD,2041610,1071666977,2025-11-05,cover_page,,,Skydance Corporation,Communication Services
+SLB,87347,1476029613,2026-09-30,cover_page,45580000000.0,2025-06-30,Schlumberger,Energy
+SMCI,1375365,659227367,2026-10-31,cover_page,15104749459.0,2025-12-31,Supermicro,Information Technology
+SNA,91440,51581233,2026-10-16,cover_page,15900000000.0,2025-06-28,Snap-on,Industrials
+SNDK,2023554,142289365,2026-10-26,cover_page,40500000000.0,2026-01-02,Sandisk,Information Technology
+SNPS,883241,190288762,2026-12-14,cover_page,79400000000.0,2026-04-30,Synopsys,Information Technology
+SO,92122,1127301098,2026-03-31,cover_page,101000000000.0,2025-06-30,Southern Company,Utilities
+SOLV,1964738,169739335,2026-10-31,cover_page,13100000000.0,2025-06-30,Solventum,Health Care
+SPG,1063761,283301181,2009-09-30,cover_page,52048000000.0,2025-06-30,Simon Property Group,Real Estate
+SPGI,64040,289900000,2026-10-23,cover_page,161000000000.0,2025-06-30,S&P Global,Financials
+SRE,1032208,653690046,2026-05-04,cover_page,49400000000.0,2025-06-30,Sempra,Utilities
+STE,1757898,97107020,2026-11-03,cover_page,24222300000.0,2025-09-30,Steris,Health Care
+STLD,1022671,142217487,2026-10-21,cover_page,13000000000.0,2025-06-30,Steel Dynamics,Materials
+STT,93751,272078043,2026-10-26,cover_page,30310000000.0,2025-06-30,State Street Corporation,Financials
+STX,1137789,229561109,2026-10-26,cover_page,65000000000.0,2024-12-27,Seagate Technology,Information Technology
+SW,2005951,524526976,2026-10-30,cover_page,22371000000.0,2025-06-30,Smurfit Westrock,Materials
+SWK,93556,148696226,2026-10-29,cover_page,10500000000.0,2025-06-27,Stanley Black & Decker,Industrials
+SWKS,4127,234854620,2026-11-04,cover_page,8300000000.0,2026-04-03,Skyworks Solutions,Information Technology
+SYF,1601712,311404854,2026-10-16,cover_page,24823465409.0,2025-06-30,Synchrony Financial,Financials
+SYK,310764,380691004,2026-09-30,cover_page,144306436547.0,2025-06-30,Stryker Corporation,Health Care
+T,732717,6736473433,2026-10-15,cover_page,207000000000.0,2025-06-30,AT&T,Communication Services
+TDG,1260221,54589836,2026-10-30,cover_page,63280488578.0,2026-03-27,TransDigm Group,Industrials
+TDY,1094285,46036417,2026-10-14,cover_page,23800000000.0,2025-06-27,Teledyne Technologies,Information Technology
+TEL,1385157,286695097,2026-11-05,cover_page,59000000000.0,2026-03-27,TE Connectivity,Information Technology
+TER,97210,156124751,2026-10-26,cover_page,12700000000.0,2025-06-29,Teradyne,Information Technology
+TFC,92230,1198488412,2026-09-30,cover_page,55400000000.0,2025-06-30,Truist Financial,Financials
+TGT,27419,452742139,2026-11-18,cover_page,45284343058.0,2025-08-01,Target Corporation,Consumer Staples
+TJX,109198,1094143141,2026-11-20,cover_page,140000000000.0,2025-08-02,TJX Companies,Consumer Discretionary
+TKO,1973266,192308492,2026-09-30,diluted_weighted_avg,13650540272.0,2025-06-30,TKO Group Holdings,Communication Services
+TMO,97745,370515868,2026-09-26,cover_page,154038987000.0,2025-06-27,Thermo Fisher Scientific,Health Care
+TMUS,1283699,1059272571,2026-10-23,cover_page,112400000000.0,2025-06-30,T-Mobile US,Communication Services
+TPL,1811074,68974683,2026-10-30,cover_page,20000000000.0,2025-06-30,Texas Pacific Land Corporation,Energy
+TPR,1116132,196516496,2026-10-23,cover_page,26530000000.0,2025-12-26,"Tapestry, Inc.",Consumer Discretionary
+TRGP,1389170,214554011,2026-10-30,cover_page,37012700000.0,2025-06-30,Targa Resources,Energy
+TRMB,864749,229243001,2026-10-30,cover_page,18700000000.0,2025-07-04,Trimble Inc.,Information Technology
+TROW,1113169,213325929,2026-10-27,cover_page,20900000000.0,2025-06-30,T. Rowe Price,Financials
+TRV,86312,204946347,2026-10-09,cover_page,59986121526.0,2025-06-30,Travelers Companies (The),Financials
+TSCO,916365,518573690,2026-10-24,cover_page,22000000000.0,2025-06-28,Tractor Supply,Consumer Discretionary
+TSLA,1318605,3952757946,2026-10-15,cover_page,892930000000.0,2025-06-30,"Tesla, Inc.",Consumer Discretionary
+TSN,100493,354000000,2026-10-03,diluted_weighted_avg,17590682675.0,2026-03-28,Tyson Foods,Consumer Staples
+TT,1466258,218895337,2026-10-23,cover_page,97200000000.0,2025-06-30,Trane Technologies,Industrials
+TTWO,946581,187213488,2026-10-26,cover_page,47087317833.0,2025-09-30,Take-Two Interactive,Communication Services
+TWLO,1447669,154734032,2026-10-16,cover_page,18700000000.0,2025-06-30,Twilio,Information Technology
+TXN,97476,913770316,2026-10-14,cover_page,188509303179.0,2025-06-30,Texas Instruments,Information Technology
+TXT,217346,169399979,2026-10-16,cover_page,14300000000.0,2025-06-28,Textron,Industrials
+TYL,860731,39759524,2026-10-26,cover_page,25541975159.0,2025-06-30,Tyler Technologies,Information Technology
+UAL,100517,324894375,2026-10-15,cover_page,25600000000.0,2025-06-30,United Airlines Holdings,Industrials
+UBER,1543151,2041898070,2026-10-30,cover_page,187600000000.0,2025-06-30,Uber,Industrials
+UDR,74208,316888770,2026-10-30,cover_page,5200000000.0,2025-06-30,"UDR, Inc.",Real Estate
+UHS,352915,60241000,2026-09-30,diluted_weighted_avg,9700000000.0,2025-06-30,Universal Health Services,Health Care
+ULTA,1403568,41986162,2026-11-30,cover_page,16866064000.0,2025-08-01,Ulta Beauty,Consumer Discretionary
+UNH,731766,896022611,2026-10-30,cover_page,281907836350.0,2025-06-30,UnitedHealth Group,Health Care
+UNP,100885,594250416,2026-10-16,cover_page,136100000000.0,2025-06-30,Union Pacific Corporation,Industrials
+UPS,1090727,713924267,2010-02-17,cover_page,74239665022.0,2025-06-30,United Parcel Service,Industrials
+URI,1067701,61916588,2026-10-19,cover_page,42700000000.0,2025-06-30,United Rentals,Industrials
+USB,36104,1558208825,2026-10-31,cover_page,70500000000.0,2025-06-30,U.S. Bancorp,Financials
+V,1403161,469280842,2010-01-27,cover_page,501700000000.0,2026-03-31,Visa Inc.,Financials
+VEEV,1393052,163769007,2026-12-01,cover_page,42600000000.0,2025-07-31,Veeva Systems,Health Care
+VICI,1705696,1101085584,2026-10-27,cover_page,34400000000.0,2025-06-30,Vici Properties,Real Estate
+VLO,1035002,278884400,2026-10-23,cover_page,41800000000.0,2025-06-30,Valero Energy,Energy
+VLTO,1967680,243141824,2026-10-20,cover_page,25700000000.0,2025-07-04,Veralto,Industrials
+VMC,1396009,128344422,2026-10-20,cover_page,34416549004.0,2025-06-30,Vulcan Materials Company,Materials
+VMRK,906107,374944409,2026-07-24,cover_page,25600000000.0,2025-06-30,Vivmark Residential,Real Estate
+VRSK,1442145,128286417,2026-10-30,cover_page,42587525686.0,2025-06-30,Verisk Analytics,Industrials
+VRSN,1014473,89700000,2026-10-16,cover_page,16400000000.0,2025-06-30,Verisign,Information Technology
+VRT,1674101,385060421,2026-10-26,cover_page,48225235174.0,2025-06-30,Vertiv,Industrials
+VRTX,875320,253537674,2026-10-31,cover_page,113400000000.0,2025-06-30,Vertex Pharmaceuticals,Health Care
+VST,1692819,339394683,2026-11-02,cover_page,65311459773.0,2025-06-30,Vistra Corp.,Utilities
+VTR,740260,528820000,2026-10-27,cover_page,28600000000.0,2025-06-30,Ventas,Real Estate
+VTRS,1792044,1146454729,2026-11-02,cover_page,10384706269.0,2025-06-30,Viatris,Health Care
+VYLR,2128626,667303030,2026-11-05,cover_page,,,Vylor,Consumer Staples
+VZ,732712,4144598336,2026-09-30,cover_page,182400000000.0,2025-06-30,Verizon,Communication Services
+WAB,943452,167802384,2026-10-16,cover_page,31100000000.0,2025-06-30,Wabtec,Industrials
+WAT,1000697,98285634,2026-11-06,cover_page,20973515517.0,2025-06-28,Waters Corporation,Health Care
+WDAY,1327811,220000000,2018-11-30,cover_page,49500000000.0,2025-07-31,"Workday, Inc.",Information Technology
+WDC,106040,374323269,2026-10-15,cover_page,47690000000.0,2026-01-02,Western Digital,Information Technology
+WEC,783325,328992329,2026-09-30,cover_page,33500000000.0,2025-06-30,WEC Energy Group,Utilities
+WELL,766704,733609863,2026-10-23,cover_page,102303567000.0,2025-06-30,Welltower,Real Estate
+WFC,72971,3001850317,2026-10-19,cover_page,257300000000.0,2025-06-30,Wells Fargo,Financials
+WM,823768,397634916,2026-10-23,cover_page,92000000000.0,2025-06-30,Waste Management,Industrials
+WMB,107263,1223167472,2026-07-30,cover_page,67728227765.0,2025-06-30,Williams Companies,Energy
+WMT,104169,7918469898,2026-11-25,cover_page,391703475732.0,2025-07-31,Walmart,Consumer Staples
+WRB,11544,371515776,2026-10-26,cover_page,21940921884.0,2025-06-30,W. R. Berkley Corporation,Financials
+WSM,719955,117067205,2026-11-22,cover_page,22608389080.0,2025-08-03,"Williams-Sonoma, Inc.",Consumer Discretionary
+WST,105770,69661036,2026-10-21,cover_page,15700000000.0,2025-06-30,West Pharmaceutical Services,Health Care
+WTW,1140536,92216232,2026-10-26,cover_page,29918279975.0,2025-06-30,Willis Towers Watson,Financials
+WY,106535,720344000,2026-10-26,cover_page,18500000000.0,2025-06-30,Weyerhaeuser,Real Estate
+WYNN,1174922,102551611,2026-10-30,cover_page,9660000000.0,2025-06-30,Wynn Resorts,Consumer Discretionary
+XEL,72903,641874448,2026-10-27,cover_page,40260845645.0,2025-06-30,Xcel Energy,Utilities
+XOM,2115436,4079222444,2026-09-30,cover_page,,,ExxonMobil,Energy
+XYL,1524472,229334592,2026-10-23,cover_page,31000000000.0,2025-06-30,Xylem Inc.,Industrials
+XYZ,1512673,607353000,2026-09-30,diluted_weighted_avg,39400000000.0,2025-06-30,"Block, Inc.",Financials
+YUM,1041061,268258657,2026-10-30,cover_page,41000000000.0,2025-06-30,Yum! Brands,Consumer Discretionary
+ZBH,1136869,189253888,2026-10-30,cover_page,18023763265.0,2025-06-30,Zimmer Biomet,Health Care
+ZBRA,877212,47087454,2026-10-27,cover_page,15500000000.0,2025-06-28,Zebra Technologies,Information Technology
+ZTS,1555280,406316147,2026-10-30,cover_page,69233000000.0,2025-06-30,Zoetis,Health Care
